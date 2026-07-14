@@ -1,0 +1,1001 @@
+child_id,age_months,gender,weight_kg,height_cm,daily_calorie_intake,diet_diversity_score,household_income_usd,mother_education_level,water_source,sanitation_access,breastfeeding_status
+CH0001,44,Male,14.7,100.2,1825,6,777,Primary,River,No,Exclusive
+CH0002,57,Female,14.0,110.9,1316,5,738,No Formal Education,Borehole,Yes,Stopped
+CH0003,34,Female,13.7,109.7,1207,7,429,Primary,Pipe-borne,No,Exclusive
+CH0004,20,Male,17.8,96.3,1548,5,523,Primary,River,No,Partial
+CH0005,48,Male,19.5,113.2,2290,5,129,Primary,River,Yes,Exclusive
+CH0006,13,Male,16.7,119.4,1924,7,746,Secondary,Borehole,Yes,Exclusive
+CH0007,26,Female,13.5,95.3,1967,7,416,Tertiary,Borehole,No,Exclusive
+CH0008,44,Male,18.5,100.0,1638,3,510,Primary,Pipe-borne,No,Stopped
+CH0009,24,Male,8.0,73.8,2021,3,960,Tertiary,River,No,Exclusive
+CH0010,28,Male,11.1,77.6,2188,3,588,No Formal Education,Borehole,No,Exclusive
+CH0011,16,Female,11.6,84.9,1039,6,501,No Formal Education,Pipe-borne,Yes,Partial
+CH0012,16,Male,13.9,89.7,2160,6,513,Primary,Pipe-borne,No,Exclusive
+CH0013,29,Female,16.0,81.8,1873,3,527,No Formal Education,Borehole,Yes,Exclusive
+CH0014,58,Female,13.2,94.6,1916,3,975,Tertiary,River,Yes,Exclusive
+CH0015,41,Male,10.4,90.0,1852,8,469,Secondary,Well,No,Exclusive
+CH0016,45,Male,17.9,107.9,1803,8,756,Primary,Well,No,Partial
+CH0017,29,Female,13.1,89.3,971,7,263,No Formal Education,Pipe-borne,No,Partial
+CH0018,8,Male,14.4,67.6,2113,4,418,Tertiary,Well,Yes,Stopped
+CH0019,27,Male,16.2,96.5,2191,4,903,Tertiary,Well,Yes,Exclusive
+CH0020,58,Female,14.2,94.8,2244,3,163,No Formal Education,Borehole,Yes,Stopped
+CH0021,7,Female,14.2,84.7,1006,5,803,Tertiary,Pipe-borne,Yes,Stopped
+CH0022,29,Male,18.1,96.1,2155,3,552,Tertiary,River,No,Exclusive
+CH0023,49,Female,14.6,82.1,1965,8,685,Primary,Pipe-borne,Yes,Partial
+CH0024,35,Male,17.5,99.0,1782,7,866,Tertiary,Borehole,Yes,Partial
+CH0025,43,Male,16.2,126.6,1038,3,637,No Formal Education,Well,No,Exclusive
+CH0026,7,Male,22.1,73.3,1514,9,360,Primary,River,Yes,Exclusive
+CH0027,26,Female,15.6,88.8,1762,5,518,No Formal Education,Pipe-borne,Yes,Partial
+CH0028,38,Male,16.6,86.9,1172,9,873,Secondary,Well,No,Exclusive
+CH0029,17,Male,18.4,89.8,1315,7,757,No Formal Education,Pipe-borne,Yes,Exclusive
+CH0030,27,Male,14.3,107.2,1405,7,912,No Formal Education,River,Yes,Exclusive
+CH0031,49,Female,11.4,101.5,1632,6,93,Primary,Pipe-borne,Yes,Partial
+CH0032,30,Female,12.1,105.2,1323,2,464,Tertiary,Pipe-borne,Yes,Stopped
+CH0033,54,Female,12.1,95.4,2330,9,747,No Formal Education,Pipe-borne,No,Stopped
+CH0034,32,Female,10.2,79.1,1289,6,904,Primary,Well,Yes,Exclusive
+CH0035,47,Female,15.3,81.6,1241,8,295,Secondary,River,No,Partial
+CH0036,33,Male,11.5,104.0,1845,1,998,Primary,River,Yes,Exclusive
+CH0037,21,Female,14.8,97.0,1513,5,133,Primary,Well,No,Partial
+CH0038,20,Female,13.4,110.1,1392,1,256,Tertiary,Well,No,Exclusive
+CH0039,52,Female,13.8,98.5,1091,8,200,No Formal Education,Well,No,Partial
+CH0040,56,Male,16.2,80.8,1398,8,717,Secondary,Borehole,Yes,Partial
+CH0041,49,Female,11.8,88.7,1721,1,577,Primary,Pipe-borne,Yes,Stopped
+CH0042,57,Female,16.6,101.8,2156,9,214,No Formal Education,Pipe-borne,Yes,Exclusive
+CH0043,8,Male,20.3,103.5,1126,2,966,No Formal Education,River,No,Stopped
+CH0044,42,Female,15.4,105.3,2294,9,194,Primary,Pipe-borne,Yes,Stopped
+CH0045,56,Male,10.9,82.4,1038,1,86,No Formal Education,Borehole,Yes,Partial
+CH0046,12,Male,11.5,80.6,1755,9,382,Primary,Well,Yes,Exclusive
+CH0047,26,Male,13.0,92.7,1716,4,452,Primary,River,Yes,Partial
+CH0048,14,Male,11.6,112.3,2072,9,463,Primary,River,No,Partial
+CH0049,44,Male,10.0,86.7,2038,7,94,Secondary,Pipe-borne,No,Partial
+CH0050,23,Female,14.6,100.5,2373,6,451,Primary,River,Yes,Exclusive
+CH0051,9,Male,13.1,100.5,1986,5,255,Tertiary,Well,Yes,Exclusive
+CH0052,30,Male,14.8,104.1,1003,9,111,No Formal Education,River,Yes,Partial
+CH0053,19,Female,18.7,115.0,1770,2,469,Secondary,Well,No,Exclusive
+CH0054,55,Male,13.1,113.7,1567,2,917,No Formal Education,Borehole,Yes,Partial
+CH0055,14,Female,9.3,87.9,1172,9,517,Secondary,Borehole,No,Exclusive
+CH0056,31,Female,12.4,69.8,1929,3,869,Tertiary,Well,No,Exclusive
+CH0057,58,Female,17.1,86.9,2070,8,68,Secondary,Pipe-borne,Yes,Stopped
+CH0058,7,Male,16.7,95.9,1083,9,414,Secondary,River,Yes,Partial
+CH0059,25,Male,16.1,90.7,1951,8,349,Secondary,Pipe-borne,Yes,Stopped
+CH0060,33,Male,11.5,118.6,2042,4,56,No Formal Education,River,No,Stopped
+CH0061,52,Female,17.0,95.2,1192,1,810,Primary,Borehole,No,Partial
+CH0062,12,Male,17.9,102.8,2294,4,477,No Formal Education,Borehole,Yes,Partial
+CH0063,49,Male,11.2,97.6,2167,9,166,Primary,Borehole,No,Exclusive
+CH0064,13,Male,13.8,90.8,2141,2,629,No Formal Education,River,Yes,Partial
+CH0065,52,Female,22.1,71.9,1076,3,556,Tertiary,Borehole,Yes,Stopped
+CH0066,40,Female,11.0,94.1,2222,8,595,Tertiary,Borehole,No,Stopped
+CH0067,19,Male,7.2,134.1,957,6,755,Secondary,Borehole,No,Partial
+CH0068,22,Male,19.5,80.1,2192,8,374,Tertiary,Borehole,No,Stopped
+CH0069,41,Male,18.5,73.2,1207,7,104,Secondary,Pipe-borne,No,Exclusive
+CH0070,55,Male,12.2,118.2,2211,5,827,Primary,Borehole,Yes,Stopped
+CH0071,45,Female,13.5,103.9,1876,9,91,Tertiary,Borehole,Yes,Exclusive
+CH0072,9,Female,9.1,97.2,2028,4,346,Primary,Pipe-borne,Yes,Stopped
+CH0073,7,Female,14.4,111.4,2151,6,280,No Formal Education,Pipe-borne,No,Exclusive
+CH0074,11,Female,18.7,85.0,2170,2,502,Primary,River,Yes,Exclusive
+CH0075,59,Male,11.8,93.7,1599,2,939,No Formal Education,Well,No,Partial
+CH0076,47,Male,17.5,106.5,982,2,443,Primary,Borehole,No,Exclusive
+CH0077,9,Male,15.9,120.3,2109,7,571,Primary,Borehole,No,Partial
+CH0078,59,Female,16.3,81.0,1151,2,407,Tertiary,Borehole,Yes,Stopped
+CH0079,34,Male,12.1,110.4,2278,2,493,Primary,River,No,Stopped
+CH0080,23,Female,12.6,99.6,1695,9,177,Tertiary,Borehole,No,Stopped
+CH0081,31,Female,6.6,97.0,1796,7,740,Tertiary,Well,No,Exclusive
+CH0082,49,Male,11.7,94.9,1109,3,454,Secondary,Pipe-borne,No,Stopped
+CH0083,39,Male,18.7,78.4,1715,3,441,Secondary,River,No,Stopped
+CH0084,15,Male,10.3,106.6,1508,7,242,No Formal Education,Pipe-borne,No,Partial
+CH0085,41,Female,10.9,85.6,1346,5,653,Primary,Borehole,No,Partial
+CH0086,19,Male,16.6,82.0,1359,6,930,No Formal Education,Borehole,No,Stopped
+CH0087,36,Female,15.6,105.6,1867,8,792,Primary,Borehole,No,Stopped
+CH0088,53,Male,16.8,104.5,1371,9,127,Secondary,Well,No,Exclusive
+CH0089,20,Female,9.3,95.9,1269,1,134,Secondary,Well,No,Exclusive
+CH0090,13,Female,24.3,108.0,1799,3,79,Primary,River,No,Stopped
+CH0091,19,Male,9.1,112.1,1822,7,774,Primary,Pipe-borne,Yes,Partial
+CH0092,28,Female,14.6,110.7,1036,6,98,Secondary,Borehole,Yes,Stopped
+CH0093,45,Female,13.4,88.7,1266,7,826,Secondary,Borehole,No,Exclusive
+CH0094,26,Male,9.3,107.2,1811,8,194,No Formal Education,Borehole,No,Partial
+CH0095,21,Female,12.5,97.5,1083,6,118,Secondary,Borehole,No,Partial
+CH0096,50,Male,14.1,115.7,2210,3,107,Primary,Well,Yes,Exclusive
+CH0097,23,Female,11.4,93.5,1371,2,746,No Formal Education,Pipe-borne,Yes,Stopped
+CH0098,52,Male,17.7,90.7,2298,7,623,Primary,Pipe-borne,Yes,Stopped
+CH0099,58,Male,13.4,87.6,1553,1,528,Tertiary,River,No,Stopped
+CH0100,29,Female,8.6,97.3,1648,3,869,No Formal Education,Well,No,Exclusive
+CH0101,31,Female,8.3,100.6,1436,4,494,Primary,Borehole,No,Partial
+CH0102,30,Female,16.4,100.8,1701,1,345,Secondary,Pipe-borne,No,Exclusive
+CH0103,50,Female,8.1,99.2,2173,5,727,Tertiary,Pipe-borne,Yes,Stopped
+CH0104,46,Female,15.3,103.1,1819,3,220,Primary,Well,No,Exclusive
+CH0105,34,Male,15.8,92.3,1409,2,624,No Formal Education,River,Yes,Partial
+CH0106,20,Female,10.0,84.5,1529,3,196,Primary,River,Yes,Exclusive
+CH0107,50,Male,17.6,83.5,1901,8,533,Tertiary,Borehole,No,Stopped
+CH0108,6,Male,7.1,106.7,1996,6,355,No Formal Education,River,Yes,Partial
+CH0109,30,Female,15.2,100.6,2205,7,722,Tertiary,Pipe-borne,Yes,Exclusive
+CH0110,12,Male,13.8,72.7,1815,6,702,Primary,River,Yes,Exclusive
+CH0111,14,Male,13.5,108.2,2283,6,895,Secondary,Borehole,Yes,Partial
+CH0112,29,Male,9.3,117.6,1933,3,658,Secondary,Pipe-borne,No,Partial
+CH0113,6,Male,10.3,86.4,2134,8,495,Primary,River,No,Stopped
+CH0114,49,Female,20.5,99.0,1051,7,270,Primary,River,Yes,Partial
+CH0115,13,Male,18.9,89.3,1928,7,604,Primary,Well,No,Stopped
+CH0116,29,Female,17.0,102.5,2118,6,994,No Formal Education,Borehole,Yes,Exclusive
+CH0117,16,Female,17.8,81.0,2206,5,853,Tertiary,River,No,Stopped
+CH0118,56,Male,17.4,94.1,1363,8,427,Tertiary,Well,No,Exclusive
+CH0119,22,Female,12.7,106.8,2036,5,669,Tertiary,Pipe-borne,No,Partial
+CH0120,13,Female,14.2,109.8,1170,9,315,Primary,Well,No,Exclusive
+CH0121,40,Female,8.1,100.1,2086,9,144,Tertiary,Well,No,Partial
+CH0122,40,Male,13.6,90.9,1359,1,311,Primary,River,Yes,Exclusive
+CH0123,38,Female,18.7,75.9,1004,6,874,No Formal Education,River,No,Exclusive
+CH0124,10,Female,11.4,85.9,2205,7,946,Secondary,River,Yes,Exclusive
+CH0125,47,Female,18.1,89.4,1061,3,120,Primary,Well,Yes,Exclusive
+CH0126,44,Male,14.4,86.6,1250,7,268,Primary,Pipe-borne,No,Stopped
+CH0127,46,Female,8.5,95.7,1333,7,582,Secondary,Borehole,Yes,Exclusive
+CH0128,33,Male,9.6,90.9,1751,2,141,Secondary,Well,No,Stopped
+CH0129,12,Male,17.7,97.1,1039,7,176,No Formal Education,River,Yes,Partial
+CH0130,14,Male,16.2,109.4,2394,1,129,Tertiary,Borehole,Yes,Partial
+CH0131,13,Male,14.4,90.1,2055,5,873,Primary,Pipe-borne,No,Stopped
+CH0132,17,Male,12.9,78.4,986,9,287,Tertiary,Borehole,No,Partial
+CH0133,39,Male,14.8,86.6,1082,7,421,Primary,River,No,Partial
+CH0134,38,Female,17.5,102.0,1267,7,965,No Formal Education,Well,No,Exclusive
+CH0135,53,Male,19.9,103.1,1028,2,535,Secondary,Well,Yes,Exclusive
+CH0136,28,Female,20.1,99.9,2169,8,743,No Formal Education,River,No,Exclusive
+CH0137,29,Female,15.5,110.6,1569,3,74,Secondary,Well,Yes,Stopped
+CH0138,42,Male,13.3,92.8,2301,8,205,Tertiary,River,Yes,Stopped
+CH0139,40,Female,14.6,119.6,1048,3,566,Tertiary,Well,Yes,Partial
+CH0140,49,Female,16.1,104.8,1884,7,681,No Formal Education,Well,Yes,Exclusive
+CH0141,45,Female,16.1,64.7,1751,2,838,Secondary,Well,Yes,Stopped
+CH0142,27,Female,19.2,116.6,2356,4,579,No Formal Education,Pipe-borne,Yes,Stopped
+CH0143,32,Male,22.5,85.8,1527,6,992,Secondary,Pipe-borne,No,Exclusive
+CH0144,40,Female,13.2,82.6,2392,9,759,Secondary,River,Yes,Stopped
+CH0145,6,Male,22.6,101.3,1345,5,106,Tertiary,Pipe-borne,Yes,Exclusive
+CH0146,40,Female,18.7,74.1,1783,9,654,Tertiary,River,Yes,Partial
+CH0147,42,Female,13.6,86.7,1193,5,68,Secondary,Borehole,No,Partial
+CH0148,52,Male,20.0,113.7,2066,8,433,Secondary,Borehole,No,Partial
+CH0149,19,Female,20.7,101.7,1149,1,914,Secondary,Pipe-borne,Yes,Exclusive
+CH0150,8,Female,12.2,104.7,1777,7,242,Tertiary,Borehole,No,Stopped
+CH0151,6,Female,20.9,87.1,1847,4,286,Tertiary,Borehole,Yes,Partial
+CH0152,10,Male,18.3,76.5,1874,5,436,Primary,Well,No,Partial
+CH0153,31,Female,23.5,103.5,2225,6,475,Secondary,Well,Yes,Partial
+CH0154,19,Male,12.3,106.2,1948,5,326,Primary,River,No,Stopped
+CH0155,44,Female,12.6,105.6,1688,1,276,Secondary,Borehole,No,Stopped
+CH0156,32,Male,5.9,97.5,1883,9,794,Tertiary,River,No,Exclusive
+CH0157,14,Male,16.3,83.4,1788,2,601,Primary,River,Yes,Partial
+CH0158,20,Female,15.5,124.3,1789,9,372,Primary,Borehole,Yes,Stopped
+CH0159,20,Female,11.7,100.8,969,2,202,No Formal Education,Pipe-borne,Yes,Exclusive
+CH0160,31,Male,13.7,92.9,1524,9,688,Secondary,Borehole,No,Partial
+CH0161,47,Male,8.8,93.0,1774,6,286,Tertiary,Well,No,Stopped
+CH0162,18,Female,18.8,96.8,2035,9,104,No Formal Education,Borehole,Yes,Stopped
+CH0163,56,Male,12.0,107.8,2287,6,485,No Formal Education,Pipe-borne,No,Exclusive
+CH0164,37,Female,26.4,97.3,2226,6,733,Secondary,River,Yes,Partial
+CH0165,44,Female,13.3,105.3,1370,2,158,No Formal Education,River,Yes,Partial
+CH0166,54,Female,11.0,96.8,990,8,915,Secondary,Well,Yes,Stopped
+CH0167,57,Female,12.4,93.7,1429,3,233,No Formal Education,Well,Yes,Partial
+CH0168,37,Male,8.4,102.7,1560,7,417,Secondary,Well,No,Exclusive
+CH0169,9,Female,15.9,102.2,1638,5,247,Tertiary,River,No,Stopped
+CH0170,35,Male,12.3,93.0,1625,3,420,Secondary,Well,No,Stopped
+CH0171,42,Female,18.5,86.0,1771,1,422,Secondary,Borehole,Yes,Exclusive
+CH0172,28,Male,12.9,99.1,1091,8,546,Primary,River,No,Stopped
+CH0173,44,Female,19.5,95.9,2165,3,648,Tertiary,Pipe-borne,Yes,Partial
+CH0174,50,Male,17.0,88.3,1037,2,250,Tertiary,River,Yes,Partial
+CH0175,20,Male,14.1,84.9,1244,1,898,Tertiary,Borehole,Yes,Stopped
+CH0176,48,Female,20.3,99.9,2103,4,558,No Formal Education,Borehole,Yes,Exclusive
+CH0177,34,Female,17.8,101.6,1908,8,371,Primary,Well,Yes,Exclusive
+CH0178,41,Female,25.8,90.7,1402,3,324,Tertiary,River,Yes,Partial
+CH0179,18,Female,12.4,88.0,1102,1,260,No Formal Education,River,No,Exclusive
+CH0180,37,Male,14.3,85.0,1472,4,553,No Formal Education,River,No,Stopped
+CH0181,12,Female,20.3,99.6,1091,9,952,No Formal Education,Pipe-borne,No,Stopped
+CH0182,56,Male,7.8,85.4,904,1,167,Primary,Well,No,Partial
+CH0183,27,Male,19.3,121.9,2160,2,752,No Formal Education,Borehole,Yes,Partial
+CH0184,33,Female,15.8,90.1,1210,9,603,Primary,Borehole,Yes,Partial
+CH0185,7,Male,10.4,65.9,1448,2,91,Secondary,Well,No,Exclusive
+CH0186,47,Male,8.5,94.6,955,3,364,No Formal Education,Borehole,No,Stopped
+CH0187,50,Male,11.3,94.1,1342,7,837,Tertiary,Borehole,No,Stopped
+CH0188,58,Male,4.9,108.3,2160,3,378,No Formal Education,Well,No,Stopped
+CH0189,11,Female,12.0,98.5,1769,9,66,Secondary,Borehole,No,Partial
+CH0190,33,Female,16.5,85.0,2120,6,332,Secondary,River,No,Stopped
+CH0191,33,Female,12.1,91.6,1484,3,992,No Formal Education,Pipe-borne,No,Exclusive
+CH0192,49,Female,19.6,98.9,1651,9,307,Secondary,Well,No,Exclusive
+CH0193,49,Male,20.6,69.0,2372,1,624,Primary,Pipe-borne,Yes,Stopped
+CH0194,25,Male,19.1,111.1,1259,3,623,Primary,Borehole,Yes,Partial
+CH0195,35,Female,14.9,85.0,1718,1,661,No Formal Education,Borehole,Yes,Stopped
+CH0196,16,Female,4.7,112.0,929,2,68,Primary,River,Yes,Exclusive
+CH0197,33,Female,11.2,99.7,1007,8,578,Primary,Well,No,Exclusive
+CH0198,30,Male,13.4,102.6,1743,7,886,Tertiary,Borehole,Yes,Exclusive
+CH0199,44,Female,10.4,108.8,1616,2,472,No Formal Education,Well,No,Stopped
+CH0200,38,Female,13.4,101.9,1790,2,515,Secondary,Well,Yes,Exclusive
+CH0201,6,Female,20.4,103.1,1859,9,422,No Formal Education,Well,No,Partial
+CH0202,32,Male,7.4,93.0,2368,6,807,Primary,Well,No,Stopped
+CH0203,57,Male,21.2,99.5,1792,5,812,Tertiary,Well,Yes,Stopped
+CH0204,18,Male,17.5,88.0,2361,6,130,No Formal Education,Pipe-borne,Yes,Exclusive
+CH0205,46,Male,15.1,90.9,1631,9,600,No Formal Education,River,No,Exclusive
+CH0206,8,Male,11.1,118.6,1505,7,597,Primary,Well,No,Partial
+CH0207,44,Male,10.5,85.3,1356,9,473,Primary,Pipe-borne,No,Stopped
+CH0208,11,Male,7.5,96.9,1514,4,478,No Formal Education,Borehole,Yes,Exclusive
+CH0209,13,Male,20.9,96.4,1597,2,437,Primary,Well,Yes,Partial
+CH0210,32,Female,20.2,91.3,1573,8,970,Primary,Borehole,No,Exclusive
+CH0211,14,Female,8.4,101.2,2170,4,758,Primary,Well,Yes,Stopped
+CH0212,42,Male,11.8,102.1,1442,9,719,Primary,Pipe-borne,No,Exclusive
+CH0213,38,Male,15.7,83.9,1756,4,253,Primary,Pipe-borne,Yes,Stopped
+CH0214,56,Female,12.8,96.2,1796,8,245,Tertiary,Pipe-borne,Yes,Exclusive
+CH0215,47,Male,6.3,82.0,2362,9,777,Primary,River,Yes,Stopped
+CH0216,49,Male,11.4,104.5,1177,9,334,Secondary,Borehole,Yes,Partial
+CH0217,29,Male,21.8,97.1,1451,4,245,No Formal Education,River,Yes,Stopped
+CH0218,20,Female,11.6,96.0,1010,1,356,Tertiary,Well,No,Partial
+CH0219,59,Female,13.3,102.9,1284,3,713,Tertiary,Borehole,No,Stopped
+CH0220,37,Female,9.4,91.7,1660,9,63,Primary,Pipe-borne,Yes,Partial
+CH0221,37,Female,16.4,106.0,2114,4,886,No Formal Education,Borehole,No,Exclusive
+CH0222,29,Female,14.5,83.6,1593,5,195,Secondary,Pipe-borne,No,Stopped
+CH0223,46,Male,11.0,111.9,2349,7,987,Primary,River,Yes,Exclusive
+CH0224,57,Female,8.8,88.4,1304,5,106,No Formal Education,River,No,Partial
+CH0225,54,Male,19.6,74.6,2258,4,772,Primary,Pipe-borne,Yes,Stopped
+CH0226,54,Male,7.6,91.1,2132,2,829,Primary,Pipe-borne,No,Stopped
+CH0227,57,Female,16.0,89.7,921,2,259,Primary,Well,No,Exclusive
+CH0228,17,Female,5.4,91.0,1577,4,578,Primary,River,No,Stopped
+CH0229,44,Male,16.8,97.8,1510,9,847,Primary,River,No,Stopped
+CH0230,7,Male,17.9,108.2,2131,8,393,Primary,Well,No,Exclusive
+CH0231,8,Male,18.4,92.7,907,3,764,Primary,River,No,Stopped
+CH0232,54,Female,13.4,86.7,1601,9,660,Secondary,Pipe-borne,No,Exclusive
+CH0233,42,Female,20.3,81.5,1428,5,328,Tertiary,Borehole,Yes,Exclusive
+CH0234,54,Female,23.2,89.4,1501,3,258,Secondary,Borehole,Yes,Exclusive
+CH0235,22,Female,12.7,72.3,1556,5,690,Primary,River,Yes,Exclusive
+CH0236,54,Female,12.2,86.3,1065,4,384,Primary,Well,Yes,Exclusive
+CH0237,7,Male,14.6,109.9,1748,8,337,Secondary,Pipe-borne,No,Partial
+CH0238,7,Female,12.1,85.1,1395,5,301,Secondary,Borehole,No,Partial
+CH0239,33,Male,11.5,102.5,1489,8,314,Tertiary,Pipe-borne,No,Exclusive
+CH0240,59,Male,11.9,80.3,1328,9,320,Secondary,River,Yes,Partial
+CH0241,28,Male,20.9,116.3,1673,4,973,Tertiary,River,Yes,Partial
+CH0242,42,Female,17.1,117.1,1062,7,969,Primary,Borehole,Yes,Stopped
+CH0243,37,Female,12.1,102.1,1265,2,749,No Formal Education,River,No,Exclusive
+CH0244,38,Female,4.2,118.9,2162,6,468,No Formal Education,Well,Yes,Partial
+CH0245,6,Male,7.8,99.3,971,8,775,No Formal Education,River,No,Stopped
+CH0246,24,Male,16.0,104.2,2368,7,844,No Formal Education,River,Yes,Stopped
+CH0247,7,Male,5.5,110.1,1554,7,260,Primary,River,No,Exclusive
+CH0248,58,Male,15.2,97.2,1168,8,414,No Formal Education,Pipe-borne,Yes,Exclusive
+CH0249,49,Male,9.7,76.4,1314,7,125,Secondary,Pipe-borne,No,Stopped
+CH0250,31,Male,14.4,104.5,2168,5,709,Secondary,Borehole,Yes,Exclusive
+CH0251,37,Female,14.3,89.3,1915,7,370,No Formal Education,Borehole,Yes,Exclusive
+CH0252,11,Female,14.5,90.2,1574,3,774,Secondary,Borehole,No,Stopped
+CH0253,37,Female,12.4,98.6,1983,5,482,Tertiary,River,No,Stopped
+CH0254,9,Female,12.3,101.8,905,7,158,Primary,Pipe-borne,Yes,Exclusive
+CH0255,16,Male,11.1,96.8,1881,9,690,No Formal Education,Well,No,Partial
+CH0256,22,Male,15.9,102.6,1469,2,571,No Formal Education,River,Yes,Exclusive
+CH0257,43,Female,17.2,86.5,1306,4,96,Primary,River,No,Partial
+CH0258,29,Male,9.1,94.5,2140,7,428,Secondary,River,Yes,Stopped
+CH0259,10,Female,13.8,105.2,925,1,876,Primary,Well,No,Partial
+CH0260,57,Female,14.8,116.3,1928,2,145,Primary,Borehole,Yes,Stopped
+CH0261,39,Female,14.7,120.5,1885,9,152,Secondary,Well,Yes,Exclusive
+CH0262,11,Male,14.7,100.2,1289,7,941,Primary,Borehole,Yes,Exclusive
+CH0263,27,Female,12.4,105.1,1609,7,903,Secondary,Well,No,Stopped
+CH0264,16,Female,15.1,118.8,1470,6,195,Secondary,Pipe-borne,Yes,Stopped
+CH0265,53,Female,16.5,86.9,2371,3,929,Primary,River,No,Stopped
+CH0266,21,Male,14.6,102.6,1653,3,991,Tertiary,River,No,Exclusive
+CH0267,38,Male,16.0,104.2,1045,2,977,Secondary,River,No,Exclusive
+CH0268,14,Female,18.0,112.4,2311,6,76,Primary,Borehole,Yes,Partial
+CH0269,11,Male,6.6,81.4,1684,4,781,Secondary,Well,No,Stopped
+CH0270,21,Male,17.8,83.7,2172,5,579,Tertiary,Pipe-borne,No,Partial
+CH0271,34,Male,15.4,95.3,1425,3,728,Tertiary,Well,No,Exclusive
+CH0272,8,Male,9.6,99.5,2385,6,994,No Formal Education,River,Yes,Partial
+CH0273,25,Male,17.2,108.5,912,3,131,Secondary,Pipe-borne,No,Partial
+CH0274,41,Male,12.4,101.2,1802,8,477,Secondary,Pipe-borne,No,Exclusive
+CH0275,24,Male,13.0,93.2,1283,9,633,Primary,River,No,Exclusive
+CH0276,31,Male,12.0,100.0,1455,4,871,Secondary,Well,No,Stopped
+CH0277,8,Male,15.2,98.6,1786,9,528,No Formal Education,River,Yes,Partial
+CH0278,24,Male,10.9,115.9,2322,7,815,Tertiary,Well,Yes,Exclusive
+CH0279,25,Female,17.6,97.0,918,3,211,Tertiary,Pipe-borne,No,Exclusive
+CH0280,37,Female,13.4,90.4,1474,7,888,No Formal Education,Pipe-borne,No,Partial
+CH0281,12,Male,12.5,100.4,1650,1,981,Secondary,River,No,Exclusive
+CH0282,57,Female,17.0,97.4,1903,3,451,Secondary,Pipe-borne,No,Stopped
+CH0283,46,Female,12.7,76.1,1318,6,557,No Formal Education,Borehole,Yes,Stopped
+CH0284,38,Male,17.8,94.8,2260,4,87,Primary,Pipe-borne,Yes,Partial
+CH0285,45,Male,17.9,93.8,1318,7,560,Tertiary,Borehole,Yes,Stopped
+CH0286,44,Male,8.7,88.5,1021,3,442,No Formal Education,Pipe-borne,Yes,Exclusive
+CH0287,23,Female,18.4,107.4,1331,1,762,No Formal Education,River,No,Exclusive
+CH0288,45,Female,8.2,85.6,943,9,543,Secondary,River,No,Exclusive
+CH0289,6,Male,18.7,100.5,2240,6,249,Tertiary,Borehole,Yes,Exclusive
+CH0290,16,Male,22.1,93.2,1280,8,304,Secondary,River,Yes,Partial
+CH0291,33,Male,17.5,96.3,1044,3,228,No Formal Education,Pipe-borne,No,Stopped
+CH0292,30,Female,5.4,99.9,2250,8,596,Primary,Pipe-borne,No,Stopped
+CH0293,55,Female,18.3,79.3,1262,2,643,Tertiary,River,No,Exclusive
+CH0294,28,Female,23.0,97.3,1973,4,438,No Formal Education,Pipe-borne,No,Partial
+CH0295,36,Female,12.8,122.5,1988,3,447,No Formal Education,Well,No,Exclusive
+CH0296,35,Male,13.9,76.3,1254,1,781,Primary,Well,Yes,Exclusive
+CH0297,47,Male,9.2,94.3,1699,7,207,No Formal Education,Pipe-borne,Yes,Partial
+CH0298,40,Male,15.2,108.5,2087,2,53,No Formal Education,River,No,Partial
+CH0299,12,Male,19.1,98.6,2064,4,216,Tertiary,Borehole,No,Exclusive
+CH0300,21,Female,16.8,103.3,1725,9,517,Tertiary,River,Yes,Stopped
+CH0301,31,Female,26.6,66.5,2051,6,458,Tertiary,Borehole,No,Exclusive
+CH0302,53,Male,14.1,102.2,1297,8,461,Secondary,River,Yes,Stopped
+CH0303,57,Male,7.5,85.9,1779,2,253,Primary,Pipe-borne,Yes,Stopped
+CH0304,54,Female,14.7,98.7,1362,7,243,Tertiary,Well,Yes,Partial
+CH0305,7,Male,4.3,94.6,1707,6,284,Secondary,River,Yes,Partial
+CH0306,6,Female,11.9,122.3,1086,9,767,Secondary,Borehole,No,Exclusive
+CH0307,53,Male,20.5,101.6,1631,7,199,Primary,Well,No,Stopped
+CH0308,17,Male,15.3,93.6,2113,1,208,Primary,Borehole,Yes,Stopped
+CH0309,10,Male,14.7,76.9,2311,8,328,No Formal Education,Pipe-borne,No,Exclusive
+CH0310,42,Male,21.3,96.5,1328,3,865,Secondary,Well,No,Exclusive
+CH0311,37,Male,12.9,104.9,1757,2,453,Tertiary,Borehole,No,Exclusive
+CH0312,14,Male,19.0,94.0,2207,3,942,Primary,River,No,Partial
+CH0313,46,Male,14.5,88.9,1136,6,727,Secondary,Pipe-borne,Yes,Exclusive
+CH0314,40,Female,15.5,88.1,2117,3,360,Tertiary,Pipe-borne,No,Exclusive
+CH0315,24,Female,9.1,101.4,2210,5,117,Secondary,Pipe-borne,Yes,Stopped
+CH0316,53,Female,12.1,104.1,1670,6,512,Primary,River,Yes,Exclusive
+CH0317,21,Female,8.4,111.3,1657,8,137,No Formal Education,River,No,Stopped
+CH0318,8,Female,13.6,83.1,1035,7,266,Secondary,Well,Yes,Stopped
+CH0319,25,Male,15.6,101.3,1691,8,50,Tertiary,River,No,Partial
+CH0320,29,Male,9.6,93.5,1070,3,184,Primary,Well,No,Exclusive
+CH0321,59,Female,22.2,93.9,1058,4,746,No Formal Education,Pipe-borne,Yes,Exclusive
+CH0322,38,Male,15.1,99.8,1100,6,400,Tertiary,Well,No,Stopped
+CH0323,29,Female,14.2,99.9,1861,7,189,Tertiary,Borehole,Yes,Partial
+CH0324,57,Female,17.1,101.3,1482,9,667,Tertiary,Pipe-borne,Yes,Partial
+CH0325,16,Male,10.7,82.3,1775,1,182,Secondary,Pipe-borne,No,Exclusive
+CH0326,54,Male,14.7,86.0,1270,8,669,Primary,Well,No,Stopped
+CH0327,13,Male,11.1,112.8,1002,8,227,Tertiary,Pipe-borne,No,Exclusive
+CH0328,41,Female,20.2,92.4,1901,6,859,Secondary,River,Yes,Exclusive
+CH0329,43,Male,9.8,98.7,2048,4,407,Primary,Borehole,No,Exclusive
+CH0330,45,Female,14.3,107.7,2236,3,429,Primary,Well,Yes,Exclusive
+CH0331,25,Female,15.3,100.6,1875,3,957,Secondary,Well,Yes,Stopped
+CH0332,40,Female,15.6,101.6,1697,6,920,Secondary,Pipe-borne,No,Partial
+CH0333,53,Male,11.7,105.7,2381,8,707,Tertiary,River,No,Exclusive
+CH0334,30,Male,10.4,69.6,2153,7,499,Primary,Pipe-borne,No,Exclusive
+CH0335,40,Female,11.7,89.1,1557,1,635,No Formal Education,Pipe-borne,Yes,Exclusive
+CH0336,30,Male,16.1,100.6,1781,6,512,Secondary,Well,No,Exclusive
+CH0337,34,Male,13.4,111.7,2120,7,157,Primary,Pipe-borne,Yes,Partial
+CH0338,23,Male,17.2,95.8,1632,7,171,Primary,Borehole,No,Partial
+CH0339,51,Female,15.9,84.9,1322,9,66,Tertiary,Pipe-borne,No,Partial
+CH0340,23,Female,4.9,85.2,1471,5,245,No Formal Education,Pipe-borne,Yes,Partial
+CH0341,7,Male,15.0,105.6,1070,1,376,Tertiary,Well,Yes,Exclusive
+CH0342,59,Female,23.0,92.4,2305,2,367,No Formal Education,Pipe-borne,No,Stopped
+CH0343,40,Male,19.3,94.9,1072,4,858,No Formal Education,River,No,Partial
+CH0344,21,Male,15.7,102.4,1562,5,528,Secondary,Well,No,Partial
+CH0345,46,Male,9.8,60.2,1352,9,301,Primary,Pipe-borne,No,Exclusive
+CH0346,41,Male,15.9,119.0,1249,1,552,Primary,Borehole,No,Exclusive
+CH0347,38,Female,17.0,86.2,1393,3,168,Primary,Borehole,Yes,Exclusive
+CH0348,9,Female,13.0,97.9,1519,5,723,No Formal Education,Well,Yes,Exclusive
+CH0349,38,Female,15.3,74.5,1927,3,759,Primary,Well,Yes,Stopped
+CH0350,19,Male,20.0,89.9,2016,4,547,Secondary,Pipe-borne,Yes,Stopped
+CH0351,26,Male,10.6,109.9,1818,3,535,No Formal Education,River,No,Partial
+CH0352,53,Male,9.8,72.0,905,4,94,No Formal Education,Pipe-borne,Yes,Stopped
+CH0353,25,Female,16.8,108.5,1187,1,363,No Formal Education,Borehole,Yes,Partial
+CH0354,13,Male,15.8,91.7,2069,8,228,No Formal Education,River,Yes,Partial
+CH0355,12,Female,18.1,100.8,2347,4,943,Secondary,River,No,Stopped
+CH0356,8,Female,16.3,102.9,1507,7,467,Primary,River,Yes,Partial
+CH0357,22,Female,11.7,100.3,1356,2,605,Secondary,Pipe-borne,No,Exclusive
+CH0358,38,Female,15.7,84.6,2125,2,832,Primary,Borehole,Yes,Partial
+CH0359,53,Female,9.4,90.6,2135,6,127,Secondary,Well,No,Exclusive
+CH0360,17,Female,13.0,77.5,1929,2,375,Tertiary,Pipe-borne,Yes,Stopped
+CH0361,56,Male,16.0,100.9,1523,6,739,Tertiary,Well,No,Stopped
+CH0362,27,Male,12.6,115.4,1275,2,406,Tertiary,River,Yes,Partial
+CH0363,27,Female,23.9,73.1,1346,4,465,Tertiary,River,No,Exclusive
+CH0364,51,Female,6.4,85.9,1734,7,564,No Formal Education,Pipe-borne,No,Partial
+CH0365,35,Male,11.8,92.8,2029,8,263,No Formal Education,Borehole,Yes,Stopped
+CH0366,43,Female,10.2,97.1,1710,3,903,Secondary,River,No,Partial
+CH0367,43,Female,11.2,105.6,2324,9,123,Secondary,Well,No,Partial
+CH0368,50,Male,11.4,93.2,2019,2,612,Tertiary,Well,Yes,Exclusive
+CH0369,56,Female,8.7,91.2,2311,8,628,Primary,Pipe-borne,Yes,Stopped
+CH0370,59,Female,17.0,108.2,1858,8,558,Tertiary,Well,No,Partial
+CH0371,13,Female,11.8,102.9,2375,4,381,Secondary,Borehole,Yes,Exclusive
+CH0372,32,Male,14.7,101.5,1748,1,142,Tertiary,River,Yes,Partial
+CH0373,32,Male,12.3,96.4,1708,1,737,Secondary,Well,Yes,Exclusive
+CH0374,39,Male,11.2,106.8,1878,2,706,Tertiary,Well,No,Exclusive
+CH0375,26,Female,20.7,87.1,1315,9,568,Primary,River,No,Partial
+CH0376,35,Female,17.7,85.5,1625,2,318,Tertiary,Pipe-borne,No,Stopped
+CH0377,38,Male,6.5,104.0,1353,2,425,Primary,Well,No,Stopped
+CH0378,33,Female,6.1,75.5,2214,6,883,Primary,Pipe-borne,No,Exclusive
+CH0379,52,Female,18.2,96.1,2116,7,53,Secondary,Pipe-borne,No,Stopped
+CH0380,38,Female,11.9,91.2,1049,7,187,Primary,Well,No,Exclusive
+CH0381,10,Female,7.4,78.1,1658,9,280,No Formal Education,Borehole,Yes,Stopped
+CH0382,53,Female,18.2,83.8,1678,6,649,No Formal Education,Pipe-borne,No,Partial
+CH0383,24,Male,14.7,93.7,1872,8,578,No Formal Education,Well,No,Stopped
+CH0384,9,Female,15.0,107.4,1662,6,101,Secondary,Pipe-borne,Yes,Exclusive
+CH0385,40,Male,17.2,87.2,1901,2,695,No Formal Education,River,Yes,Exclusive
+CH0386,54,Female,8.8,109.6,2316,1,772,Secondary,Borehole,Yes,Stopped
+CH0387,22,Male,7.5,95.8,2239,5,374,Secondary,Borehole,No,Partial
+CH0388,49,Female,20.3,110.7,975,9,954,No Formal Education,River,Yes,Exclusive
+CH0389,33,Male,8.3,87.7,1498,8,780,Primary,River,No,Exclusive
+CH0390,35,Female,9.1,94.4,2193,4,766,Tertiary,Pipe-borne,No,Exclusive
+CH0391,34,Male,9.9,99.4,1124,5,772,Secondary,River,No,Exclusive
+CH0392,51,Female,22.3,92.8,1012,5,326,No Formal Education,Borehole,Yes,Exclusive
+CH0393,58,Male,16.0,106.4,1150,6,585,Secondary,River,Yes,Partial
+CH0394,11,Female,17.9,68.5,2156,3,535,Primary,Well,No,Stopped
+CH0395,40,Male,14.8,124.1,1740,5,565,Primary,Well,No,Partial
+CH0396,46,Male,11.6,105.3,1613,2,201,No Formal Education,Pipe-borne,No,Partial
+CH0397,42,Female,16.5,92.9,2006,1,532,Secondary,Borehole,Yes,Exclusive
+CH0398,29,Female,7.8,88.4,1024,1,308,Tertiary,Well,No,Partial
+CH0399,34,Male,9.6,84.6,2098,7,373,Tertiary,River,Yes,Exclusive
+CH0400,54,Female,16.9,102.7,1992,2,918,Secondary,Well,No,Partial
+CH0401,51,Male,8.6,106.9,1970,4,217,Secondary,Well,Yes,Exclusive
+CH0402,58,Male,13.2,93.0,1783,5,737,Secondary,Pipe-borne,No,Exclusive
+CH0403,36,Male,13.4,108.3,2179,7,359,No Formal Education,River,Yes,Partial
+CH0404,40,Female,11.9,84.1,929,2,852,Primary,River,Yes,Partial
+CH0405,38,Male,6.2,82.0,1180,6,528,Tertiary,River,Yes,Stopped
+CH0406,57,Male,11.5,116.8,1823,1,105,No Formal Education,Pipe-borne,Yes,Stopped
+CH0407,26,Female,10.7,102.1,2160,7,669,Secondary,River,Yes,Stopped
+CH0408,37,Female,14.6,111.8,2171,9,522,Secondary,River,Yes,Partial
+CH0409,28,Female,14.4,84.8,1267,5,345,Primary,Well,No,Partial
+CH0410,38,Female,15.5,83.9,1394,5,510,Secondary,Well,No,Exclusive
+CH0411,8,Male,11.3,90.7,1948,4,373,No Formal Education,River,No,Stopped
+CH0412,23,Male,16.1,85.1,1617,3,863,No Formal Education,Borehole,No,Exclusive
+CH0413,30,Male,7.8,103.5,1916,9,895,Primary,Borehole,Yes,Exclusive
+CH0414,47,Male,6.7,86.0,2237,5,190,No Formal Education,River,No,Exclusive
+CH0415,36,Female,4.7,80.9,1505,8,716,Tertiary,Borehole,Yes,Exclusive
+CH0416,59,Male,12.0,96.7,1274,9,311,No Formal Education,Pipe-borne,Yes,Stopped
+CH0417,8,Male,11.0,79.5,1538,5,834,No Formal Education,Well,Yes,Exclusive
+CH0418,45,Female,17.2,73.4,1948,9,469,No Formal Education,Pipe-borne,No,Partial
+CH0419,51,Male,11.4,96.6,2257,2,793,Tertiary,Well,Yes,Partial
+CH0420,29,Male,15.1,74.0,2278,9,290,Secondary,Borehole,No,Partial
+CH0421,55,Male,17.3,104.3,1015,4,404,No Formal Education,Borehole,No,Stopped
+CH0422,37,Male,11.3,78.3,947,6,898,Primary,River,No,Exclusive
+CH0423,52,Male,15.2,68.1,998,6,819,Tertiary,Borehole,No,Stopped
+CH0424,27,Male,18.0,91.5,2382,6,810,Primary,Borehole,No,Exclusive
+CH0425,28,Female,9.0,96.7,1304,2,638,No Formal Education,River,Yes,Stopped
+CH0426,7,Female,14.1,100.9,2137,7,229,Primary,River,Yes,Stopped
+CH0427,32,Male,11.3,97.1,1584,6,115,No Formal Education,Well,No,Exclusive
+CH0428,47,Male,9.3,82.3,1802,1,869,Tertiary,Borehole,Yes,Stopped
+CH0429,7,Female,7.9,103.6,1402,2,397,Primary,Well,No,Exclusive
+CH0430,31,Male,9.2,106.5,2371,7,220,Primary,Well,Yes,Partial
+CH0431,22,Male,14.2,80.5,1793,1,523,No Formal Education,Pipe-borne,Yes,Partial
+CH0432,45,Male,7.6,92.8,1157,1,583,No Formal Education,Borehole,Yes,Partial
+CH0433,38,Female,11.8,91.7,1743,1,416,Secondary,Borehole,Yes,Stopped
+CH0434,14,Male,17.3,97.6,1020,8,156,No Formal Education,Pipe-borne,Yes,Partial
+CH0435,48,Female,15.8,92.5,1709,4,488,No Formal Education,Well,Yes,Exclusive
+CH0436,59,Male,11.9,94.2,1877,4,884,Secondary,Borehole,Yes,Partial
+CH0437,53,Female,20.8,102.7,953,2,276,No Formal Education,Well,Yes,Partial
+CH0438,44,Female,21.6,81.6,1918,1,493,No Formal Education,Pipe-borne,Yes,Stopped
+CH0439,34,Male,14.1,103.8,2254,9,491,Secondary,River,Yes,Exclusive
+CH0440,47,Female,4.1,108.7,1683,7,445,Tertiary,Well,Yes,Stopped
+CH0441,31,Male,17.5,114.6,1140,4,777,Tertiary,Borehole,Yes,Stopped
+CH0442,40,Female,4.8,69.3,1382,6,630,No Formal Education,River,Yes,Exclusive
+CH0443,55,Male,19.9,92.8,1912,2,133,No Formal Education,Well,No,Stopped
+CH0444,30,Male,18.3,71.4,1086,7,664,Secondary,Well,Yes,Exclusive
+CH0445,29,Female,21.1,65.8,1555,2,600,Secondary,River,Yes,Partial
+CH0446,18,Male,15.0,96.7,1161,8,62,Tertiary,River,Yes,Exclusive
+CH0447,12,Male,12.6,90.2,1852,8,858,Primary,River,Yes,Exclusive
+CH0448,41,Female,12.2,98.6,2287,1,874,No Formal Education,Borehole,Yes,Exclusive
+CH0449,50,Male,11.8,100.8,1390,8,742,Primary,Borehole,Yes,Stopped
+CH0450,25,Male,17.9,110.0,1330,2,542,Primary,Well,No,Exclusive
+CH0451,6,Female,16.8,95.6,1138,6,317,Secondary,Well,No,Exclusive
+CH0452,13,Female,14.5,130.1,1203,1,574,No Formal Education,Pipe-borne,No,Exclusive
+CH0453,51,Male,11.1,98.7,1197,5,169,No Formal Education,Borehole,Yes,Partial
+CH0454,21,Male,24.5,117.1,975,7,402,Secondary,Well,Yes,Exclusive
+CH0455,19,Female,17.6,67.0,2256,1,106,Primary,River,Yes,Stopped
+CH0456,17,Female,7.6,111.2,1898,2,89,Secondary,River,No,Exclusive
+CH0457,56,Male,11.9,92.8,1541,7,935,Tertiary,Borehole,Yes,Exclusive
+CH0458,28,Female,17.7,71.6,2397,6,385,No Formal Education,River,Yes,Partial
+CH0459,20,Male,10.8,100.0,1726,3,689,Tertiary,Pipe-borne,No,Exclusive
+CH0460,33,Male,15.4,91.4,1182,2,222,Secondary,Well,No,Stopped
+CH0461,39,Male,17.8,102.0,1490,4,596,No Formal Education,Well,Yes,Exclusive
+CH0462,7,Male,0.4,107.1,971,3,308,Tertiary,Well,Yes,Stopped
+CH0463,37,Male,13.6,77.1,2186,7,937,Tertiary,Borehole,Yes,Partial
+CH0464,28,Female,13.7,107.2,1602,8,566,Primary,River,Yes,Exclusive
+CH0465,27,Female,12.4,95.1,1474,2,779,No Formal Education,Pipe-borne,No,Partial
+CH0466,56,Female,15.2,111.2,1899,7,572,Tertiary,Borehole,Yes,Exclusive
+CH0467,30,Female,16.6,92.5,1791,8,943,Tertiary,Well,Yes,Stopped
+CH0468,27,Male,14.6,89.4,911,6,888,Primary,Pipe-borne,No,Partial
+CH0469,27,Male,12.5,95.3,1040,6,166,Tertiary,Well,Yes,Exclusive
+CH0470,54,Male,16.5,96.2,916,1,233,Tertiary,Well,Yes,Stopped
+CH0471,57,Male,14.2,87.0,1986,4,955,Tertiary,Borehole,No,Partial
+CH0472,47,Female,13.1,89.0,1152,1,923,Primary,Well,No,Exclusive
+CH0473,11,Male,8.8,80.3,1364,4,165,Tertiary,Pipe-borne,Yes,Partial
+CH0474,20,Male,7.7,89.8,1275,2,211,Tertiary,Well,No,Exclusive
+CH0475,59,Female,8.7,103.1,1880,5,628,No Formal Education,River,No,Stopped
+CH0476,48,Female,15.1,93.4,1419,9,761,No Formal Education,Well,Yes,Stopped
+CH0477,42,Female,13.7,107.1,989,3,592,Primary,Borehole,No,Partial
+CH0478,38,Female,8.1,92.8,1619,8,636,Secondary,Pipe-borne,Yes,Partial
+CH0479,13,Male,16.6,77.8,1703,3,286,No Formal Education,Borehole,Yes,Exclusive
+CH0480,58,Male,19.5,102.2,1695,6,888,Primary,River,Yes,Stopped
+CH0481,49,Female,11.6,86.9,1529,4,115,Tertiary,Well,Yes,Exclusive
+CH0482,49,Male,7.0,92.2,2098,8,119,Tertiary,Borehole,No,Stopped
+CH0483,10,Male,11.2,109.9,975,6,858,Primary,Borehole,Yes,Partial
+CH0484,44,Male,17.4,81.1,1825,8,496,Tertiary,Borehole,Yes,Exclusive
+CH0485,9,Female,16.2,97.0,1299,1,465,Tertiary,Borehole,Yes,Exclusive
+CH0486,11,Male,10.3,94.5,1869,6,581,Secondary,River,Yes,Stopped
+CH0487,50,Female,20.1,103.4,1994,1,490,Tertiary,River,No,Stopped
+CH0488,37,Male,19.4,105.3,2103,1,787,No Formal Education,Well,No,Stopped
+CH0489,57,Male,11.1,98.2,2047,8,995,Tertiary,Well,No,Partial
+CH0490,35,Male,11.0,90.7,2304,7,513,Primary,Pipe-borne,Yes,Exclusive
+CH0491,52,Female,11.6,100.7,2216,3,970,Secondary,River,No,Stopped
+CH0492,40,Male,12.0,111.0,1696,6,445,Tertiary,Borehole,No,Partial
+CH0493,45,Female,17.8,94.7,1094,9,760,Primary,Borehole,Yes,Stopped
+CH0494,57,Female,15.7,91.8,1127,7,600,No Formal Education,Pipe-borne,No,Exclusive
+CH0495,21,Female,17.5,99.7,2354,3,706,Tertiary,Borehole,Yes,Stopped
+CH0496,18,Male,16.7,95.5,2359,6,606,Secondary,Pipe-borne,No,Exclusive
+CH0497,55,Male,20.9,78.9,1360,4,444,Tertiary,Well,No,Partial
+CH0498,47,Male,9.8,97.9,1517,3,375,Primary,River,No,Partial
+CH0499,35,Male,15.5,78.8,1944,9,942,Secondary,Pipe-borne,No,Stopped
+CH0500,24,Female,5.3,99.5,963,2,968,Tertiary,Borehole,Yes,Exclusive
+CH0501,22,Female,8.7,85.4,1064,1,140,No Formal Education,Pipe-borne,Yes,Exclusive
+CH0502,24,Female,13.7,95.4,926,2,799,Secondary,Well,No,Exclusive
+CH0503,33,Male,15.7,99.7,2234,7,119,No Formal Education,Borehole,Yes,Stopped
+CH0504,31,Female,13.6,124.4,1911,1,215,Primary,Well,No,Exclusive
+CH0505,42,Male,11.7,103.9,1184,6,691,Tertiary,Well,No,Exclusive
+CH0506,31,Female,12.4,111.4,1180,7,263,No Formal Education,Pipe-borne,No,Exclusive
+CH0507,58,Male,19.5,117.5,1737,9,901,Primary,Well,No,Exclusive
+CH0508,28,Male,12.5,100.9,1730,8,650,Tertiary,Borehole,No,Stopped
+CH0509,14,Female,21.0,98.4,2087,6,384,Primary,Well,No,Stopped
+CH0510,17,Female,17.2,82.2,1817,3,813,No Formal Education,Well,Yes,Exclusive
+CH0511,58,Female,15.8,93.6,1123,8,418,Primary,Pipe-borne,Yes,Exclusive
+CH0512,6,Female,9.2,86.3,1683,7,910,Secondary,Well,No,Partial
+CH0513,6,Male,17.7,90.2,2069,3,633,Tertiary,River,Yes,Partial
+CH0514,52,Female,12.0,117.4,1864,9,726,Primary,Pipe-borne,No,Exclusive
+CH0515,39,Female,9.2,96.4,1849,2,98,No Formal Education,Pipe-borne,Yes,Exclusive
+CH0516,37,Female,16.1,84.5,1953,3,101,Tertiary,Borehole,Yes,Partial
+CH0517,59,Male,8.4,111.5,944,2,338,Secondary,Borehole,Yes,Partial
+CH0518,53,Male,11.0,106.5,1370,1,839,Tertiary,Borehole,No,Exclusive
+CH0519,30,Female,14.0,107.1,933,4,675,Secondary,Borehole,Yes,Stopped
+CH0520,45,Male,22.9,70.9,1552,5,288,Tertiary,River,No,Stopped
+CH0521,50,Female,11.3,118.4,2350,6,182,Primary,Pipe-borne,No,Exclusive
+CH0522,58,Male,12.2,88.3,1729,5,835,Primary,Well,No,Exclusive
+CH0523,6,Male,16.9,104.3,1120,1,215,No Formal Education,Borehole,Yes,Partial
+CH0524,21,Male,9.0,125.3,1433,3,423,Secondary,Borehole,Yes,Partial
+CH0525,44,Male,15.8,120.9,1591,1,422,No Formal Education,Borehole,Yes,Stopped
+CH0526,10,Female,18.8,83.3,2290,5,854,Primary,Well,No,Exclusive
+CH0527,27,Female,12.8,77.7,1831,5,527,Secondary,Borehole,No,Partial
+CH0528,34,Female,18.1,112.2,1740,6,804,No Formal Education,Well,Yes,Stopped
+CH0529,8,Male,15.2,96.7,1910,8,528,No Formal Education,Pipe-borne,No,Stopped
+CH0530,17,Female,11.1,89.0,1481,1,881,No Formal Education,Pipe-borne,Yes,Stopped
+CH0531,31,Female,13.2,102.5,2039,4,699,No Formal Education,Pipe-borne,Yes,Partial
+CH0532,21,Female,12.5,93.0,1138,1,640,No Formal Education,River,Yes,Partial
+CH0533,56,Male,13.6,103.4,2258,9,731,Secondary,Well,Yes,Exclusive
+CH0534,42,Male,14.6,95.8,1340,7,684,No Formal Education,Borehole,No,Exclusive
+CH0535,27,Male,16.4,103.7,1047,7,737,Secondary,Borehole,Yes,Stopped
+CH0536,34,Female,16.0,84.3,1932,5,349,No Formal Education,Borehole,Yes,Stopped
+CH0537,19,Female,4.3,112.1,2211,7,131,Primary,Borehole,Yes,Partial
+CH0538,33,Female,13.6,103.4,1287,2,136,Primary,River,Yes,Partial
+CH0539,10,Male,8.0,102.8,1973,4,274,No Formal Education,Borehole,Yes,Exclusive
+CH0540,52,Male,12.9,81.6,1815,7,65,Tertiary,River,Yes,Exclusive
+CH0541,54,Female,13.5,115.4,1537,3,871,Primary,Well,Yes,Exclusive
+CH0542,35,Male,17.9,94.8,1177,2,407,Secondary,Pipe-borne,No,Partial
+CH0543,51,Male,13.9,103.7,1888,2,212,No Formal Education,Borehole,No,Stopped
+CH0544,57,Male,15.0,91.1,2223,1,659,Secondary,Pipe-borne,No,Exclusive
+CH0545,10,Male,17.2,98.1,1488,5,717,Tertiary,Well,No,Exclusive
+CH0546,17,Female,18.9,98.6,1548,6,563,No Formal Education,Well,Yes,Partial
+CH0547,21,Male,13.5,61.2,1517,6,399,Primary,Borehole,No,Exclusive
+CH0548,31,Male,14.4,102.0,1034,9,958,Secondary,Well,No,Stopped
+CH0549,31,Male,14.0,118.6,1479,4,730,Primary,Pipe-borne,No,Partial
+CH0550,53,Male,11.8,101.5,2070,1,513,Primary,Borehole,Yes,Exclusive
+CH0551,26,Female,10.9,83.5,1389,6,876,No Formal Education,River,No,Exclusive
+CH0552,44,Female,4.9,102.8,1377,5,886,Secondary,Borehole,No,Partial
+CH0553,41,Male,9.7,107.7,2082,6,424,Tertiary,Pipe-borne,Yes,Partial
+CH0554,38,Male,6.9,101.1,1283,3,141,Primary,Borehole,No,Exclusive
+CH0555,35,Male,19.0,94.1,1062,2,230,No Formal Education,Borehole,Yes,Stopped
+CH0556,42,Male,14.8,92.1,1340,6,792,No Formal Education,Pipe-borne,No,Partial
+CH0557,28,Male,13.5,92.0,2112,1,350,Tertiary,Borehole,Yes,Stopped
+CH0558,15,Male,11.1,103.4,1314,7,709,No Formal Education,Borehole,No,Exclusive
+CH0559,59,Female,14.1,78.1,2262,7,841,Primary,Pipe-borne,No,Stopped
+CH0560,10,Male,10.6,90.5,2104,7,238,No Formal Education,Well,No,Exclusive
+CH0561,41,Female,14.7,114.1,1187,1,908,Secondary,Pipe-borne,Yes,Exclusive
+CH0562,39,Female,15.0,114.6,1086,4,911,Secondary,Borehole,No,Exclusive
+CH0563,57,Male,10.6,77.3,2061,7,363,Primary,River,Yes,Exclusive
+CH0564,36,Female,10.5,81.4,1029,9,542,Secondary,River,Yes,Stopped
+CH0565,15,Female,17.8,91.8,1093,5,972,Tertiary,Pipe-borne,Yes,Exclusive
+CH0566,24,Female,13.8,105.7,1215,2,971,No Formal Education,River,Yes,Exclusive
+CH0567,37,Female,10.9,73.1,1043,7,177,Primary,Borehole,No,Stopped
+CH0568,6,Female,12.5,94.3,915,1,568,Tertiary,Borehole,No,Partial
+CH0569,10,Female,10.0,89.3,2225,7,475,No Formal Education,Pipe-borne,No,Stopped
+CH0570,50,Male,13.7,110.9,1322,6,608,Tertiary,Borehole,Yes,Stopped
+CH0571,9,Female,17.3,74.9,1144,7,614,Primary,Well,No,Stopped
+CH0572,21,Female,13.9,96.1,1826,3,236,Primary,Borehole,Yes,Exclusive
+CH0573,29,Female,23.5,90.3,2030,3,599,Tertiary,Pipe-borne,Yes,Exclusive
+CH0574,21,Male,15.7,112.6,2011,7,502,No Formal Education,Well,Yes,Exclusive
+CH0575,7,Female,14.9,102.2,1028,2,520,Secondary,Well,No,Partial
+CH0576,54,Male,10.4,88.0,1806,1,787,Secondary,River,No,Exclusive
+CH0577,33,Female,13.0,105.2,1786,9,614,Tertiary,Borehole,Yes,Partial
+CH0578,37,Male,10.9,90.3,1240,9,960,Primary,Pipe-borne,No,Exclusive
+CH0579,32,Male,5.3,107.0,903,7,273,No Formal Education,River,No,Stopped
+CH0580,25,Female,17.9,92.2,2250,7,203,No Formal Education,River,Yes,Exclusive
+CH0581,29,Female,12.0,107.7,2333,3,609,Primary,Borehole,Yes,Partial
+CH0582,17,Male,11.0,100.2,1205,2,400,Secondary,Borehole,No,Partial
+CH0583,55,Female,14.8,134.1,1807,7,196,No Formal Education,Pipe-borne,Yes,Exclusive
+CH0584,40,Male,16.0,94.4,1506,9,954,Tertiary,River,Yes,Stopped
+CH0585,38,Male,12.7,99.6,2148,1,625,Secondary,Pipe-borne,No,Exclusive
+CH0586,38,Male,14.0,89.2,2271,4,398,Tertiary,River,No,Exclusive
+CH0587,56,Male,17.0,95.0,1891,6,231,Secondary,River,Yes,Exclusive
+CH0588,48,Male,12.6,62.6,1220,7,686,Primary,River,No,Stopped
+CH0589,42,Female,15.2,100.6,1458,7,228,Tertiary,Borehole,Yes,Partial
+CH0590,17,Male,7.4,111.1,2104,2,88,Tertiary,River,Yes,Stopped
+CH0591,8,Male,9.0,99.8,1517,4,821,Primary,River,No,Partial
+CH0592,6,Female,16.4,79.2,1610,5,943,Tertiary,River,Yes,Partial
+CH0593,38,Male,8.8,85.4,2309,1,52,Secondary,Well,Yes,Partial
+CH0594,45,Female,14.9,65.8,2031,1,113,No Formal Education,Borehole,Yes,Stopped
+CH0595,15,Female,13.4,106.7,1430,3,78,No Formal Education,Well,No,Exclusive
+CH0596,48,Female,12.5,82.9,1309,3,421,Primary,Borehole,No,Exclusive
+CH0597,49,Male,10.7,94.7,2219,8,572,Secondary,Pipe-borne,No,Exclusive
+CH0598,34,Male,17.6,93.2,1717,9,146,Tertiary,Well,Yes,Exclusive
+CH0599,18,Male,20.9,112.9,2094,1,919,Tertiary,Pipe-borne,Yes,Exclusive
+CH0600,17,Female,15.2,96.0,2254,2,491,No Formal Education,River,No,Stopped
+CH0601,36,Male,15.3,104.7,1392,2,252,Tertiary,Pipe-borne,No,Stopped
+CH0602,51,Female,11.3,101.6,2118,4,460,No Formal Education,Pipe-borne,No,Stopped
+CH0603,7,Male,9.2,111.3,911,2,70,Primary,Pipe-borne,Yes,Stopped
+CH0604,56,Female,13.8,92.1,1094,7,600,Tertiary,Pipe-borne,No,Stopped
+CH0605,55,Male,10.1,117.4,1389,9,784,Secondary,Borehole,Yes,Stopped
+CH0606,40,Male,6.9,71.2,1694,7,151,Tertiary,Well,No,Stopped
+CH0607,28,Male,17.2,105.3,1780,6,95,No Formal Education,Borehole,Yes,Exclusive
+CH0608,22,Female,17.4,84.6,1081,1,115,Primary,Borehole,Yes,Partial
+CH0609,31,Female,10.6,89.1,1861,9,652,No Formal Education,Borehole,No,Stopped
+CH0610,13,Male,15.0,101.8,1555,5,213,Tertiary,Pipe-borne,Yes,Partial
+CH0611,34,Male,18.0,101.7,2239,5,160,No Formal Education,Borehole,No,Stopped
+CH0612,31,Female,14.8,102.3,1593,6,387,No Formal Education,Well,Yes,Stopped
+CH0613,15,Female,9.2,78.4,929,9,172,Primary,Borehole,Yes,Exclusive
+CH0614,31,Female,13.1,112.4,2019,8,754,Secondary,River,No,Partial
+CH0615,39,Male,19.3,84.2,2304,8,496,Tertiary,Pipe-borne,Yes,Exclusive
+CH0616,56,Female,15.0,85.8,1677,8,660,Primary,River,No,Exclusive
+CH0617,46,Male,16.2,102.7,1343,1,340,Secondary,Well,No,Partial
+CH0618,12,Female,15.4,91.6,1197,1,720,No Formal Education,Well,No,Exclusive
+CH0619,9,Male,10.6,98.7,1707,8,461,Secondary,Well,Yes,Stopped
+CH0620,58,Female,11.5,69.1,1744,5,664,No Formal Education,Well,Yes,Stopped
+CH0621,55,Female,15.4,98.4,1915,9,946,No Formal Education,Borehole,Yes,Stopped
+CH0622,50,Female,17.3,97.6,2284,2,330,Primary,Pipe-borne,No,Stopped
+CH0623,16,Female,18.4,88.9,2297,9,92,No Formal Education,Well,No,Stopped
+CH0624,34,Female,10.6,70.1,1453,8,535,Primary,River,Yes,Exclusive
+CH0625,41,Male,15.7,92.4,1202,9,645,Secondary,Well,Yes,Exclusive
+CH0626,30,Female,18.7,94.6,1320,4,752,Secondary,Pipe-borne,No,Stopped
+CH0627,26,Female,10.1,90.6,2169,1,100,No Formal Education,River,Yes,Stopped
+CH0628,41,Female,19.9,73.0,2160,1,947,Primary,River,No,Exclusive
+CH0629,15,Male,20.6,114.1,1084,5,259,No Formal Education,River,Yes,Partial
+CH0630,42,Female,24.5,87.3,1367,2,175,Primary,Borehole,No,Exclusive
+CH0631,14,Male,14.9,92.3,1653,8,541,Primary,Well,Yes,Exclusive
+CH0632,29,Female,14.9,66.1,1262,5,558,Primary,Borehole,Yes,Exclusive
+CH0633,40,Female,17.3,114.1,2206,5,630,Secondary,River,No,Exclusive
+CH0634,54,Male,17.2,89.4,1235,2,826,Primary,Borehole,No,Exclusive
+CH0635,40,Female,18.5,96.2,1061,7,307,Secondary,Borehole,No,Partial
+CH0636,53,Male,17.1,108.4,2083,8,979,Primary,Borehole,Yes,Stopped
+CH0637,41,Male,13.6,86.9,2397,1,237,Secondary,Well,No,Stopped
+CH0638,23,Female,18.9,106.6,2245,2,279,Tertiary,River,No,Partial
+CH0639,54,Male,9.7,70.3,911,4,238,Secondary,River,Yes,Stopped
+CH0640,44,Female,14.0,101.6,2347,5,464,Secondary,Well,No,Stopped
+CH0641,37,Female,20.3,113.9,1996,2,59,No Formal Education,Borehole,No,Stopped
+CH0642,29,Male,9.0,88.0,1487,1,163,Primary,Borehole,No,Partial
+CH0643,28,Male,11.3,108.4,1100,9,125,Tertiary,Pipe-borne,Yes,Partial
+CH0644,37,Male,16.7,117.0,1421,1,725,No Formal Education,Pipe-borne,Yes,Stopped
+CH0645,42,Male,15.6,91.9,1404,4,551,Primary,Pipe-borne,Yes,Stopped
+CH0646,17,Female,10.5,90.9,1687,2,134,Tertiary,Well,No,Stopped
+CH0647,54,Female,12.3,84.2,1962,4,98,Tertiary,River,Yes,Exclusive
+CH0648,18,Male,9.3,88.9,959,8,544,Tertiary,Pipe-borne,No,Exclusive
+CH0649,28,Female,17.9,85.2,1477,8,887,Primary,River,No,Exclusive
+CH0650,30,Female,13.0,84.2,1220,9,738,Tertiary,River,No,Partial
+CH0651,40,Female,21.2,109.4,2358,5,436,Tertiary,River,Yes,Stopped
+CH0652,46,Female,14.3,85.5,2331,7,438,No Formal Education,Well,Yes,Partial
+CH0653,35,Male,13.1,98.1,1822,3,267,Secondary,Well,No,Partial
+CH0654,22,Male,12.7,95.5,2309,4,750,Primary,Well,No,Partial
+CH0655,54,Female,13.0,113.0,1468,9,395,Secondary,Well,Yes,Stopped
+CH0656,25,Male,14.4,89.0,2001,1,279,No Formal Education,Pipe-borne,Yes,Exclusive
+CH0657,53,Male,24.0,99.6,2117,2,304,Secondary,Borehole,Yes,Stopped
+CH0658,30,Male,12.6,104.5,2208,5,285,Tertiary,Borehole,No,Stopped
+CH0659,27,Female,12.8,112.9,1426,3,75,Tertiary,Borehole,Yes,Partial
+CH0660,18,Female,14.3,88.8,1423,2,633,Primary,Pipe-borne,Yes,Partial
+CH0661,24,Female,18.4,87.6,1512,1,310,Primary,Borehole,Yes,Partial
+CH0662,54,Male,8.3,82.3,2079,3,815,Primary,Pipe-borne,No,Exclusive
+CH0663,41,Female,15.8,121.8,2263,1,320,No Formal Education,Pipe-borne,Yes,Exclusive
+CH0664,17,Female,10.7,111.6,1024,1,172,Primary,Pipe-borne,No,Exclusive
+CH0665,46,Male,16.2,94.5,1770,1,705,No Formal Education,Borehole,No,Stopped
+CH0666,24,Female,12.0,118.2,1179,8,306,Tertiary,River,No,Partial
+CH0667,17,Female,4.8,93.8,1816,3,705,Secondary,Borehole,Yes,Stopped
+CH0668,14,Male,15.5,103.7,1521,1,470,Tertiary,Borehole,Yes,Exclusive
+CH0669,12,Male,15.4,95.1,1745,7,308,Tertiary,Well,Yes,Partial
+CH0670,33,Male,11.7,99.8,1573,3,997,Tertiary,Pipe-borne,No,Exclusive
+CH0671,19,Female,11.4,98.5,2051,8,96,Primary,River,Yes,Partial
+CH0672,36,Female,8.8,89.9,1213,4,912,Primary,Well,No,Partial
+CH0673,57,Female,17.1,108.1,1231,4,574,Primary,River,Yes,Stopped
+CH0674,24,Male,17.5,103.6,2073,5,937,Secondary,River,Yes,Stopped
+CH0675,52,Male,10.5,107.3,2377,6,257,Primary,Pipe-borne,Yes,Exclusive
+CH0676,21,Female,11.8,98.8,935,7,360,No Formal Education,Borehole,Yes,Stopped
+CH0677,58,Female,13.7,84.1,2343,4,796,Tertiary,Pipe-borne,No,Stopped
+CH0678,10,Male,23.1,115.5,1945,8,198,Secondary,Pipe-borne,No,Stopped
+CH0679,40,Male,16.2,91.8,1105,6,883,Secondary,Well,No,Partial
+CH0680,17,Male,10.2,99.4,1538,1,487,Secondary,Pipe-borne,No,Stopped
+CH0681,30,Male,15.2,102.6,1747,1,204,Secondary,Borehole,Yes,Exclusive
+CH0682,57,Female,8.5,99.3,2279,9,727,Secondary,River,No,Partial
+CH0683,26,Male,16.9,106.0,1339,6,139,No Formal Education,Pipe-borne,No,Partial
+CH0684,41,Female,20.7,107.9,1628,8,747,Tertiary,River,No,Stopped
+CH0685,58,Female,20.7,92.3,2019,7,879,Secondary,Pipe-borne,Yes,Partial
+CH0686,28,Female,16.9,114.5,1840,6,407,Tertiary,River,No,Exclusive
+CH0687,21,Male,11.7,91.8,1063,4,223,Primary,Pipe-borne,No,Exclusive
+CH0688,44,Male,8.8,99.0,1047,7,266,Secondary,Well,Yes,Partial
+CH0689,50,Male,8.4,90.3,1193,9,956,Secondary,River,Yes,Stopped
+CH0690,58,Male,2.8,86.9,1094,7,505,Tertiary,Pipe-borne,No,Stopped
+CH0691,47,Female,16.8,107.5,1562,1,825,Secondary,Pipe-borne,No,Partial
+CH0692,44,Male,13.6,132.5,1379,9,658,Secondary,Well,Yes,Exclusive
+CH0693,19,Male,17.6,90.7,1022,4,678,Secondary,Well,No,Partial
+CH0694,36,Female,19.7,109.6,2323,3,248,No Formal Education,Well,Yes,Stopped
+CH0695,10,Male,14.4,91.1,1598,4,881,No Formal Education,River,No,Stopped
+CH0696,40,Female,14.6,94.9,1864,4,535,Secondary,River,No,Partial
+CH0697,28,Female,12.1,116.1,2375,2,582,No Formal Education,Well,No,Exclusive
+CH0698,34,Female,12.6,82.1,1560,1,249,Primary,Borehole,No,Partial
+CH0699,48,Female,16.9,78.9,2027,1,420,Secondary,Borehole,No,Exclusive
+CH0700,16,Female,13.3,94.0,2385,8,902,Primary,Pipe-borne,Yes,Exclusive
+CH0701,23,Female,12.7,103.0,1609,2,497,Tertiary,Borehole,Yes,Partial
+CH0702,52,Female,13.9,100.6,1295,5,297,Primary,Pipe-borne,No,Partial
+CH0703,17,Female,17.5,99.3,1811,4,837,Tertiary,River,No,Exclusive
+CH0704,14,Male,11.2,95.4,2260,8,313,Secondary,River,No,Exclusive
+CH0705,15,Male,13.7,104.4,1904,2,107,Tertiary,Borehole,Yes,Exclusive
+CH0706,49,Male,15.0,60.0,2065,9,351,Tertiary,River,Yes,Exclusive
+CH0707,22,Male,18.6,86.0,1216,7,80,Primary,Well,Yes,Stopped
+CH0708,43,Female,13.0,93.9,2324,7,547,Primary,Well,Yes,Partial
+CH0709,12,Male,11.1,103.5,1580,1,298,Primary,Borehole,Yes,Exclusive
+CH0710,51,Female,12.1,112.9,2233,2,654,Secondary,Borehole,Yes,Partial
+CH0711,18,Male,18.2,84.4,1394,4,826,Secondary,Pipe-borne,Yes,Exclusive
+CH0712,45,Male,22.1,112.5,1455,4,320,Primary,River,Yes,Partial
+CH0713,47,Male,8.7,89.6,1509,3,655,Secondary,Pipe-borne,No,Partial
+CH0714,14,Female,9.6,93.4,1008,7,715,Secondary,Pipe-borne,Yes,Exclusive
+CH0715,55,Male,13.3,102.0,1271,8,443,Tertiary,Well,Yes,Exclusive
+CH0716,32,Female,14.4,92.6,1754,2,846,Tertiary,Well,Yes,Partial
+CH0717,7,Female,17.1,108.3,1515,4,551,Primary,Well,Yes,Partial
+CH0718,10,Male,10.4,90.1,1667,3,641,Secondary,Well,No,Partial
+CH0719,34,Male,9.7,90.3,1105,2,853,Tertiary,Pipe-borne,Yes,Stopped
+CH0720,42,Male,14.6,107.6,1746,6,133,No Formal Education,Well,No,Exclusive
+CH0721,43,Female,13.0,85.8,942,4,414,Secondary,River,No,Stopped
+CH0722,24,Male,17.7,98.0,1764,6,935,No Formal Education,Well,No,Stopped
+CH0723,13,Female,15.9,75.1,2168,2,598,Primary,Well,Yes,Exclusive
+CH0724,53,Female,16.2,116.8,2210,4,391,Secondary,Well,Yes,Exclusive
+CH0725,50,Male,13.6,109.5,2278,6,888,Primary,Borehole,Yes,Stopped
+CH0726,6,Male,23.4,128.0,1684,5,456,Primary,River,No,Exclusive
+CH0727,27,Female,10.6,111.1,1375,3,474,Primary,River,No,Partial
+CH0728,57,Female,16.4,81.4,982,8,793,Primary,Pipe-borne,No,Partial
+CH0729,22,Female,8.9,103.0,2033,7,142,Primary,Pipe-borne,No,Stopped
+CH0730,12,Male,9.7,84.0,1089,3,897,Secondary,Well,Yes,Stopped
+CH0731,30,Female,11.6,113.9,1699,6,663,No Formal Education,Borehole,Yes,Exclusive
+CH0732,50,Male,20.5,81.8,1835,4,461,Secondary,Pipe-borne,Yes,Exclusive
+CH0733,9,Female,15.1,81.2,1150,5,481,Secondary,Pipe-borne,No,Stopped
+CH0734,41,Female,11.6,75.7,1190,5,727,Secondary,Well,No,Stopped
+CH0735,11,Male,15.5,89.1,2124,7,208,Tertiary,Well,Yes,Partial
+CH0736,36,Female,14.1,86.7,1225,5,63,Tertiary,Pipe-borne,Yes,Partial
+CH0737,24,Male,12.0,79.9,2332,3,422,Secondary,Pipe-borne,No,Exclusive
+CH0738,49,Male,8.4,118.9,1736,5,274,No Formal Education,River,Yes,Partial
+CH0739,59,Female,19.8,101.4,1407,7,554,Secondary,Borehole,Yes,Exclusive
+CH0740,44,Male,14.8,99.9,1630,5,122,Primary,River,No,Exclusive
+CH0741,32,Male,22.7,114.1,971,5,298,Tertiary,Pipe-borne,No,Exclusive
+CH0742,15,Female,17.8,98.1,2170,9,560,Tertiary,River,No,Partial
+CH0743,31,Male,16.2,86.0,1540,3,652,Secondary,River,Yes,Stopped
+CH0744,24,Male,12.3,74.6,1839,6,265,Secondary,Pipe-borne,No,Stopped
+CH0745,44,Male,9.6,85.3,1507,1,651,No Formal Education,Well,Yes,Partial
+CH0746,8,Female,13.1,113.1,1465,5,590,No Formal Education,Pipe-borne,Yes,Stopped
+CH0747,50,Male,9.5,79.9,2267,8,996,Primary,Well,No,Exclusive
+CH0748,18,Female,16.6,99.2,953,5,866,Secondary,Pipe-borne,Yes,Stopped
+CH0749,55,Female,20.5,107.4,1427,9,988,Secondary,Pipe-borne,No,Partial
+CH0750,33,Male,13.0,98.4,1510,6,269,Secondary,Pipe-borne,No,Stopped
+CH0751,25,Male,17.8,99.8,1092,8,889,Tertiary,Borehole,Yes,Exclusive
+CH0752,33,Male,11.2,102.9,957,8,776,Primary,Well,Yes,Exclusive
+CH0753,13,Female,12.8,99.6,2360,3,270,No Formal Education,Borehole,No,Partial
+CH0754,46,Male,10.7,114.3,2034,7,438,Tertiary,Pipe-borne,No,Partial
+CH0755,44,Male,5.5,82.5,1028,7,603,Tertiary,River,No,Partial
+CH0756,6,Male,13.9,97.9,1605,6,696,Tertiary,Borehole,No,Exclusive
+CH0757,8,Male,14.5,73.2,1751,7,91,Tertiary,Well,No,Stopped
+CH0758,18,Male,18.3,70.1,2249,2,725,Primary,Pipe-borne,No,Stopped
+CH0759,33,Female,17.2,94.0,907,9,922,Secondary,Borehole,Yes,Partial
+CH0760,54,Female,17.2,101.5,928,1,332,No Formal Education,River,Yes,Stopped
+CH0761,30,Male,10.1,114.6,2035,1,107,No Formal Education,Borehole,Yes,Stopped
+CH0762,38,Male,15.8,124.0,1846,3,863,Tertiary,Well,Yes,Partial
+CH0763,43,Male,20.3,110.8,1030,3,883,Tertiary,Borehole,No,Partial
+CH0764,58,Male,15.5,103.7,1087,1,586,Primary,River,Yes,Exclusive
+CH0765,11,Female,21.3,96.9,1608,7,122,Tertiary,River,Yes,Exclusive
+CH0766,49,Male,22.1,76.6,2398,4,934,No Formal Education,Well,No,Exclusive
+CH0767,50,Female,12.9,93.2,2287,2,972,No Formal Education,River,Yes,Exclusive
+CH0768,37,Female,11.2,110.5,2127,5,178,Secondary,Pipe-borne,No,Stopped
+CH0769,50,Male,11.0,105.8,1111,6,648,Secondary,River,No,Stopped
+CH0770,52,Female,7.9,79.6,1175,9,891,No Formal Education,Pipe-borne,No,Exclusive
+CH0771,26,Female,11.9,102.4,1996,4,475,No Formal Education,Borehole,No,Exclusive
+CH0772,21,Female,18.8,101.3,1142,2,997,Primary,Pipe-borne,No,Partial
+CH0773,59,Female,5.2,99.2,2025,5,714,Primary,Pipe-borne,Yes,Stopped
+CH0774,26,Male,9.9,94.7,1886,3,743,No Formal Education,Borehole,Yes,Stopped
+CH0775,16,Male,13.5,103.0,1584,2,174,Tertiary,River,Yes,Exclusive
+CH0776,42,Female,10.5,103.4,1070,1,116,Secondary,Pipe-borne,No,Stopped
+CH0777,41,Male,11.9,87.3,1552,2,55,No Formal Education,River,Yes,Partial
+CH0778,40,Male,12.0,100.5,1087,6,686,Tertiary,Borehole,Yes,Partial
+CH0779,24,Male,13.0,92.7,2364,8,363,No Formal Education,Well,Yes,Stopped
+CH0780,25,Male,11.1,77.2,2009,3,375,Secondary,River,Yes,Exclusive
+CH0781,23,Male,10.8,88.3,2399,9,614,Secondary,River,No,Stopped
+CH0782,52,Female,17.7,76.2,951,9,627,Primary,Well,Yes,Partial
+CH0783,46,Male,18.2,106.8,1010,2,875,Primary,Well,No,Exclusive
+CH0784,54,Male,8.5,99.3,1776,8,555,Primary,Borehole,No,Stopped
+CH0785,19,Male,3.0,90.7,1966,5,131,Primary,River,Yes,Exclusive
+CH0786,20,Male,18.3,112.0,1110,4,648,Secondary,River,No,Exclusive
+CH0787,36,Female,9.1,95.8,2123,5,51,Tertiary,Borehole,No,Partial
+CH0788,6,Female,14.9,77.8,1757,4,253,Tertiary,River,No,Exclusive
+CH0789,58,Female,7.7,89.7,1526,8,711,Tertiary,Pipe-borne,No,Stopped
+CH0790,59,Female,19.2,114.6,1949,4,854,No Formal Education,Pipe-borne,No,Exclusive
+CH0791,59,Male,24.2,87.0,1198,6,453,Primary,Pipe-borne,No,Exclusive
+CH0792,8,Female,14.7,98.3,2000,2,152,Primary,River,No,Stopped
+CH0793,21,Male,13.6,103.9,1823,5,585,Secondary,Pipe-borne,Yes,Partial
+CH0794,28,Male,12.7,102.1,1036,6,417,Secondary,Pipe-borne,Yes,Partial
+CH0795,16,Male,17.1,124.4,1943,5,261,No Formal Education,Borehole,No,Stopped
+CH0796,17,Male,16.3,80.9,1339,2,626,No Formal Education,Borehole,No,Stopped
+CH0797,15,Male,18.0,82.1,1110,7,258,Tertiary,Well,Yes,Partial
+CH0798,37,Female,11.5,81.1,1651,4,812,Secondary,Well,Yes,Exclusive
+CH0799,21,Female,15.4,91.4,1334,8,946,Primary,Well,Yes,Stopped
+CH0800,13,Female,11.8,108.2,1679,7,166,Tertiary,Well,Yes,Exclusive
+CH0801,43,Female,9.8,82.6,2130,7,677,Primary,Borehole,No,Stopped
+CH0802,17,Male,13.8,108.4,1338,9,798,Tertiary,Borehole,No,Partial
+CH0803,29,Female,10.3,95.4,1565,1,527,Primary,Borehole,Yes,Exclusive
+CH0804,33,Male,18.7,81.7,1965,6,154,No Formal Education,Pipe-borne,Yes,Exclusive
+CH0805,58,Female,10.6,74.0,1310,6,544,Tertiary,Pipe-borne,Yes,Stopped
+CH0806,13,Male,15.5,76.7,1705,6,820,Primary,Well,Yes,Exclusive
+CH0807,33,Male,11.6,87.0,1509,6,95,Primary,Pipe-borne,No,Stopped
+CH0808,41,Female,15.1,93.0,1326,7,872,Secondary,River,Yes,Partial
+CH0809,31,Male,11.9,111.2,2198,6,380,Tertiary,Borehole,Yes,Exclusive
+CH0810,13,Male,9.0,104.6,2371,1,265,Primary,Well,Yes,Stopped
+CH0811,55,Female,15.9,84.9,1801,3,541,Secondary,Well,No,Exclusive
+CH0812,33,Male,13.1,99.9,1841,2,862,Primary,River,No,Stopped
+CH0813,33,Female,15.1,114.8,1641,6,971,Tertiary,Pipe-borne,No,Stopped
+CH0814,42,Female,12.3,117.5,2292,8,894,No Formal Education,Well,Yes,Stopped
+CH0815,46,Female,8.7,91.2,2143,3,498,Tertiary,Pipe-borne,Yes,Partial
+CH0816,41,Male,18.3,106.5,2155,8,585,Tertiary,Pipe-borne,Yes,Exclusive
+CH0817,32,Male,16.9,111.7,1227,8,560,Primary,River,No,Partial
+CH0818,59,Male,11.7,76.9,2366,5,507,Primary,Well,No,Stopped
+CH0819,22,Female,14.3,88.9,951,8,596,Tertiary,Pipe-borne,Yes,Stopped
+CH0820,14,Male,18.2,121.6,1275,6,585,Secondary,Pipe-borne,Yes,Partial
+CH0821,38,Female,12.2,91.4,1162,5,589,Secondary,River,No,Partial
+CH0822,58,Female,12.8,59.9,1166,9,533,Secondary,River,Yes,Exclusive
+CH0823,25,Male,15.0,93.5,1258,7,65,Primary,Pipe-borne,Yes,Stopped
+CH0824,18,Female,12.2,108.5,2240,8,620,Primary,River,Yes,Partial
+CH0825,33,Male,17.4,95.1,2247,1,292,Tertiary,Pipe-borne,No,Stopped
+CH0826,53,Male,13.3,103.6,1551,2,999,No Formal Education,Well,Yes,Stopped
+CH0827,34,Male,10.9,106.3,2344,8,256,Primary,Borehole,Yes,Exclusive
+CH0828,18,Male,16.4,90.7,945,9,961,Tertiary,River,Yes,Exclusive
+CH0829,51,Male,9.4,88.8,1499,4,320,Tertiary,Borehole,Yes,Exclusive
+CH0830,40,Female,22.1,96.8,1619,9,810,No Formal Education,Pipe-borne,No,Partial
+CH0831,11,Female,20.3,97.1,2192,4,828,Secondary,Pipe-borne,No,Stopped
+CH0832,23,Female,16.1,95.6,1500,9,754,Tertiary,Pipe-borne,No,Partial
+CH0833,56,Male,15.7,96.1,1280,7,896,Tertiary,Borehole,Yes,Partial
+CH0834,10,Male,15.5,86.0,1017,2,779,Tertiary,Pipe-borne,No,Exclusive
+CH0835,52,Male,12.0,104.0,1015,9,164,Secondary,River,Yes,Stopped
+CH0836,30,Female,15.2,102.2,1159,4,629,Secondary,Well,No,Stopped
+CH0837,7,Male,10.3,79.0,1998,8,348,No Formal Education,Well,Yes,Exclusive
+CH0838,15,Female,16.0,90.3,1204,7,886,Primary,River,No,Stopped
+CH0839,35,Female,17.5,96.1,906,7,532,Secondary,Well,No,Exclusive
+CH0840,55,Male,12.5,88.6,1265,8,446,Primary,Borehole,No,Partial
+CH0841,50,Male,11.6,102.6,1422,1,443,Primary,Pipe-borne,Yes,Partial
+CH0842,10,Female,9.2,94.2,2271,5,124,Secondary,Pipe-borne,Yes,Exclusive
+CH0843,38,Male,19.8,97.0,2361,2,531,Tertiary,Pipe-borne,Yes,Partial
+CH0844,59,Female,11.9,90.2,2138,2,152,No Formal Education,Borehole,No,Partial
+CH0845,6,Male,13.2,71.1,1328,1,346,Primary,Borehole,Yes,Exclusive
+CH0846,23,Male,15.2,70.4,1690,5,227,Tertiary,Borehole,Yes,Partial
+CH0847,37,Female,15.1,102.1,1646,2,264,Secondary,River,Yes,Stopped
+CH0848,52,Male,17.0,98.2,1266,4,364,Primary,Borehole,Yes,Partial
+CH0849,54,Female,12.5,100.3,1212,3,88,Primary,Well,Yes,Exclusive
+CH0850,16,Male,9.4,96.6,1437,3,308,Primary,River,Yes,Stopped
+CH0851,26,Female,8.7,97.6,1820,2,765,Tertiary,River,No,Stopped
+CH0852,31,Female,11.7,106.6,1977,6,56,Tertiary,River,No,Partial
+CH0853,30,Male,10.2,100.3,2390,2,98,Tertiary,Borehole,Yes,Stopped
+CH0854,27,Female,12.8,107.5,1764,8,587,Primary,River,No,Exclusive
+CH0855,32,Male,19.2,97.1,2087,8,210,Primary,Borehole,No,Stopped
+CH0856,54,Male,12.5,91.4,1681,5,918,No Formal Education,Borehole,Yes,Partial
+CH0857,18,Male,12.5,97.3,1233,7,225,No Formal Education,River,Yes,Partial
+CH0858,38,Female,13.9,85.0,1697,4,640,Tertiary,Pipe-borne,No,Stopped
+CH0859,39,Female,12.4,90.4,1247,1,51,Tertiary,Pipe-borne,Yes,Exclusive
+CH0860,46,Male,13.7,97.1,1172,2,944,Secondary,River,No,Exclusive
+CH0861,40,Male,16.2,97.0,1862,4,504,Tertiary,Pipe-borne,No,Partial
+CH0862,6,Female,17.5,93.7,1619,1,977,No Formal Education,Well,No,Partial
+CH0863,26,Male,18.0,78.3,2337,8,693,No Formal Education,Well,Yes,Exclusive
+CH0864,53,Male,22.2,102.6,1399,9,325,No Formal Education,Borehole,No,Stopped
+CH0865,11,Female,16.3,105.0,2016,4,547,Primary,Pipe-borne,Yes,Stopped
+CH0866,33,Male,22.9,114.7,1584,3,678,Primary,Well,Yes,Stopped
+CH0867,22,Female,10.9,100.3,978,2,725,Tertiary,River,Yes,Stopped
+CH0868,10,Male,22.4,95.0,1521,5,849,Secondary,Pipe-borne,Yes,Exclusive
+CH0869,36,Female,12.5,82.8,2140,3,77,Secondary,Well,Yes,Partial
+CH0870,10,Male,12.9,112.9,1846,7,382,Secondary,Well,No,Partial
+CH0871,43,Male,13.5,98.0,1257,6,50,Primary,River,Yes,Stopped
+CH0872,8,Female,13.1,97.3,1517,1,237,No Formal Education,Borehole,Yes,Exclusive
+CH0873,58,Male,14.3,92.0,1406,8,105,No Formal Education,River,Yes,Exclusive
+CH0874,28,Female,11.7,91.2,2104,2,596,Primary,Borehole,Yes,Stopped
+CH0875,42,Male,17.3,103.3,1475,5,161,Secondary,Well,Yes,Stopped
+CH0876,58,Female,11.8,82.7,2169,9,847,Secondary,Borehole,No,Stopped
+CH0877,42,Female,16.6,114.5,1143,8,359,Tertiary,Well,Yes,Partial
+CH0878,15,Female,20.1,111.9,1405,2,85,Tertiary,Well,Yes,Stopped
+CH0879,15,Female,12.6,90.8,1321,9,488,Secondary,Pipe-borne,No,Partial
+CH0880,24,Male,17.2,84.6,2243,5,778,Primary,Borehole,Yes,Exclusive
+CH0881,22,Male,16.2,70.8,2010,6,641,Secondary,Borehole,No,Exclusive
+CH0882,26,Female,23.0,80.0,1116,3,875,Tertiary,Borehole,No,Partial
+CH0883,19,Female,12.0,103.8,2201,3,644,Secondary,River,No,Partial
+CH0884,14,Female,17.2,98.8,1908,8,626,Primary,Pipe-borne,No,Partial
+CH0885,51,Male,7.5,100.9,2092,2,374,No Formal Education,Pipe-borne,Yes,Partial
+CH0886,6,Male,12.0,72.9,1229,2,689,Primary,Pipe-borne,Yes,Stopped
+CH0887,56,Male,15.4,90.3,1549,5,356,Primary,River,No,Exclusive
+CH0888,50,Male,19.6,111.4,2364,6,583,Tertiary,Borehole,No,Stopped
+CH0889,18,Female,9.1,93.8,1290,2,777,Primary,Borehole,Yes,Partial
+CH0890,9,Female,17.1,79.7,1280,5,668,Primary,Borehole,No,Stopped
+CH0891,6,Female,13.7,93.7,2229,7,158,Tertiary,Pipe-borne,No,Stopped
+CH0892,54,Male,7.9,85.7,1641,8,421,Tertiary,Pipe-borne,No,Exclusive
+CH0893,45,Male,14.7,99.0,1719,7,406,No Formal Education,Well,Yes,Stopped
+CH0894,37,Male,20.8,95.2,1572,8,230,Secondary,River,No,Exclusive
+CH0895,39,Female,9.5,101.5,1412,9,405,Primary,River,Yes,Partial
+CH0896,33,Female,13.6,80.4,1848,5,725,Tertiary,Pipe-borne,Yes,Stopped
+CH0897,36,Male,10.1,89.6,2111,5,117,No Formal Education,Well,Yes,Partial
+CH0898,13,Female,12.1,108.1,1829,4,341,Secondary,Borehole,No,Exclusive
+CH0899,44,Male,19.7,78.7,1812,9,741,Tertiary,Pipe-borne,No,Partial
+CH0900,31,Male,12.9,83.0,1543,5,230,Secondary,River,Yes,Partial
+CH0901,39,Female,19.6,97.4,1326,2,515,Secondary,River,Yes,Exclusive
+CH0902,59,Male,18.4,98.4,1401,8,483,Primary,River,Yes,Partial
+CH0903,59,Female,12.5,89.1,1629,7,513,Primary,Borehole,No,Partial
+CH0904,8,Male,12.0,91.7,2183,8,730,Tertiary,River,No,Partial
+CH0905,55,Female,10.4,101.4,970,3,963,Secondary,Borehole,Yes,Stopped
+CH0906,17,Female,10.3,105.2,1377,4,583,Tertiary,Borehole,Yes,Partial
+CH0907,6,Female,15.4,82.2,2101,5,115,Tertiary,Borehole,No,Exclusive
+CH0908,59,Male,13.9,99.4,1356,6,70,Secondary,Pipe-borne,Yes,Stopped
+CH0909,49,Male,11.5,113.1,1088,1,661,Tertiary,Borehole,No,Stopped
+CH0910,10,Female,7.8,93.6,1190,4,433,Secondary,Well,No,Exclusive
+CH0911,35,Female,14.4,82.0,1819,5,861,Secondary,River,Yes,Partial
+CH0912,35,Male,12.1,81.5,1191,7,664,Secondary,Pipe-borne,Yes,Stopped
+CH0913,22,Male,13.2,93.1,1655,5,608,Secondary,River,No,Stopped
+CH0914,53,Male,15.2,107.4,2206,1,88,No Formal Education,Borehole,No,Stopped
+CH0915,52,Female,4.0,94.5,1276,7,334,Secondary,Pipe-borne,No,Partial
+CH0916,28,Male,7.9,97.3,2079,8,871,Primary,Well,No,Stopped
+CH0917,20,Male,23.2,83.0,1407,7,651,Primary,Borehole,No,Exclusive
+CH0918,42,Female,12.0,106.8,2336,4,646,Primary,River,Yes,Partial
+CH0919,26,Male,3.9,81.3,1427,8,834,Secondary,Well,No,Exclusive
+CH0920,19,Male,8.2,88.9,2278,5,385,Primary,Borehole,No,Exclusive
+CH0921,7,Male,23.9,102.6,1458,9,237,No Formal Education,Well,No,Stopped
+CH0922,16,Female,11.2,70.5,2110,5,720,Tertiary,Borehole,Yes,Stopped
+CH0923,56,Female,18.6,97.1,1954,1,292,Secondary,Pipe-borne,Yes,Stopped
+CH0924,44,Female,14.5,82.5,1159,9,122,Primary,Borehole,No,Exclusive
+CH0925,43,Female,12.1,95.2,1320,5,528,No Formal Education,Pipe-borne,No,Partial
+CH0926,39,Female,17.1,90.8,1203,6,610,Tertiary,Borehole,Yes,Stopped
+CH0927,43,Female,4.5,120.3,1841,4,150,No Formal Education,Borehole,Yes,Stopped
+CH0928,55,Female,8.2,90.3,1962,6,563,Primary,River,Yes,Exclusive
+CH0929,39,Male,12.0,117.1,1441,8,805,No Formal Education,Well,Yes,Partial
+CH0930,23,Male,8.6,102.0,2201,3,225,Tertiary,Well,No,Exclusive
+CH0931,35,Female,11.7,85.4,2126,5,287,Primary,Well,Yes,Stopped
+CH0932,20,Male,17.4,99.0,1989,2,959,Tertiary,Borehole,No,Exclusive
+CH0933,32,Male,14.5,91.3,1007,2,108,No Formal Education,Borehole,No,Stopped
+CH0934,56,Female,19.3,97.9,1167,7,914,Secondary,Borehole,Yes,Partial
+CH0935,39,Male,14.8,86.4,1121,6,148,Secondary,Pipe-borne,Yes,Exclusive
+CH0936,57,Male,18.0,115.3,2013,4,920,Secondary,Pipe-borne,Yes,Stopped
+CH0937,43,Male,13.7,106.1,1592,5,544,Secondary,River,Yes,Stopped
+CH0938,38,Male,11.6,95.4,1154,1,996,Tertiary,Borehole,No,Stopped
+CH0939,29,Male,19.9,115.7,2378,7,563,Secondary,Well,No,Stopped
+CH0940,20,Female,11.2,95.9,1152,8,804,Tertiary,Well,No,Exclusive
+CH0941,35,Female,15.4,108.2,1156,9,346,Primary,River,Yes,Stopped
+CH0942,47,Female,17.1,95.5,1282,8,260,Secondary,Well,No,Exclusive
+CH0943,56,Male,17.4,99.7,1341,5,172,Tertiary,River,Yes,Stopped
+CH0944,22,Female,9.3,94.0,1498,3,278,Secondary,Borehole,No,Exclusive
+CH0945,10,Male,18.2,96.1,2013,9,643,Secondary,Well,Yes,Exclusive
+CH0946,34,Male,10.1,97.0,1289,6,705,Secondary,Borehole,No,Stopped
+CH0947,9,Male,17.2,87.0,1481,5,437,Tertiary,Pipe-borne,No,Stopped
+CH0948,15,Male,16.1,90.2,1967,3,189,No Formal Education,Well,Yes,Stopped
+CH0949,22,Female,17.3,92.4,1497,6,590,Secondary,Pipe-borne,No,Stopped
+CH0950,15,Female,9.2,97.8,918,3,440,Secondary,Well,No,Partial
+CH0951,22,Male,16.4,94.6,2024,6,319,Primary,Borehole,Yes,Stopped
+CH0952,25,Female,18.3,109.1,1506,4,808,No Formal Education,River,Yes,Stopped
+CH0953,29,Male,14.8,105.2,2280,2,61,Tertiary,Borehole,Yes,Stopped
+CH0954,10,Female,10.7,92.6,932,8,916,Primary,Borehole,Yes,Exclusive
+CH0955,39,Female,17.7,111.6,2152,4,438,Secondary,Borehole,Yes,Stopped
+CH0956,11,Male,14.5,117.5,1761,9,386,Primary,Well,No,Exclusive
+CH0957,58,Female,7.3,70.5,1054,7,555,Primary,River,Yes,Exclusive
+CH0958,7,Male,10.4,106.2,2346,2,155,Secondary,Pipe-borne,No,Exclusive
+CH0959,18,Female,11.9,86.7,1804,4,81,No Formal Education,Borehole,No,Exclusive
+CH0960,48,Male,20.0,104.6,2169,5,123,No Formal Education,Well,Yes,Partial
+CH0961,48,Male,19.3,109.9,1304,3,220,Primary,Pipe-borne,No,Stopped
+CH0962,53,Female,19.3,84.5,1743,9,898,Secondary,Borehole,No,Exclusive
+CH0963,16,Female,14.9,72.8,2084,5,118,Tertiary,Pipe-borne,Yes,Stopped
+CH0964,56,Male,17.7,105.0,1646,2,862,Primary,Borehole,No,Exclusive
+CH0965,52,Female,9.4,96.6,2040,3,411,Tertiary,Pipe-borne,Yes,Partial
+CH0966,28,Female,14.0,75.0,1170,9,698,Primary,Pipe-borne,Yes,Exclusive
+CH0967,21,Male,15.8,125.4,1669,7,482,Primary,River,Yes,Stopped
+CH0968,36,Male,9.7,102.5,1071,2,978,Secondary,River,No,Stopped
+CH0969,16,Female,14.8,103.0,1173,9,149,Secondary,Borehole,No,Partial
+CH0970,59,Male,20.7,111.4,1158,4,707,Tertiary,Well,No,Stopped
+CH0971,21,Male,16.2,88.0,2058,9,58,Tertiary,River,No,Stopped
+CH0972,13,Male,17.7,96.6,1321,2,623,No Formal Education,Pipe-borne,Yes,Exclusive
+CH0973,9,Female,4.2,79.2,2344,4,746,Secondary,River,No,Stopped
+CH0974,45,Female,20.2,87.7,2109,5,78,Primary,River,Yes,Exclusive
+CH0975,9,Male,13.3,99.6,1263,2,942,Primary,Borehole,No,Partial
+CH0976,30,Female,10.9,75.0,1277,1,163,No Formal Education,River,No,Stopped
+CH0977,8,Male,13.3,87.4,1479,7,511,Secondary,River,No,Exclusive
+CH0978,37,Female,8.1,83.9,1790,1,970,Primary,Pipe-borne,No,Stopped
+CH0979,8,Male,18.2,96.7,1621,8,192,No Formal Education,River,No,Exclusive
+CH0980,32,Male,12.7,101.9,2119,3,439,No Formal Education,Pipe-borne,Yes,Partial
+CH0981,34,Female,11.0,103.9,1780,6,681,Primary,River,No,Exclusive
+CH0982,37,Male,13.3,107.0,2021,7,731,Primary,River,No,Stopped
+CH0983,55,Female,18.5,111.5,1504,1,206,Tertiary,Well,No,Exclusive
+CH0984,56,Female,14.5,102.3,921,6,384,Secondary,River,No,Stopped
+CH0985,24,Male,8.4,117.6,2373,7,910,Tertiary,Pipe-borne,Yes,Partial
+CH0986,26,Male,15.9,96.4,2095,6,309,No Formal Education,Pipe-borne,No,Exclusive
+CH0987,10,Female,10.3,92.9,1282,4,131,Primary,Borehole,Yes,Stopped
+CH0988,23,Male,5.4,102.3,1033,1,803,Tertiary,Borehole,No,Stopped
+CH0989,33,Male,20.0,92.4,2349,9,490,No Formal Education,Well,Yes,Stopped
+CH0990,47,Male,15.8,117.2,1948,4,994,Secondary,Pipe-borne,Yes,Exclusive
+CH0991,27,Male,13.7,108.6,1402,7,221,Primary,Pipe-borne,Yes,Exclusive
+CH0992,26,Male,12.6,104.0,2108,7,280,Tertiary,Pipe-borne,Yes,Exclusive
+CH0993,11,Female,19.6,96.6,2008,2,769,Secondary,Well,Yes,Partial
+CH0994,6,Female,26.3,90.1,1043,1,124,Tertiary,Pipe-borne,No,Stopped
+CH0995,10,Male,15.8,103.4,2335,8,319,No Formal Education,Borehole,Yes,Stopped
+CH0996,46,Male,9.9,81.5,1123,8,948,Secondary,Well,No,Partial
+CH0997,17,Male,13.4,113.4,1119,7,675,Tertiary,Borehole,Yes,Partial
+CH0998,31,Female,15.7,92.9,1078,8,111,Secondary,Borehole,Yes,Exclusive
+CH0999,51,Male,4.6,98.7,1332,3,923,No Formal Education,Well,No,Exclusive
+CH1000,39,Female,15.3,84.1,1164,2,369,Secondary,River,Yes,Exclusive

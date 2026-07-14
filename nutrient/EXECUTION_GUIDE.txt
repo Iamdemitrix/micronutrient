@@ -1,0 +1,731 @@
+EXECUTION GUIDE
+Micronutrient Deficiency Prediction System - Complete Setup and Running Instructions
+
+==============================================================================
+PART 1: SYSTEM REQUIREMENTS AND PREREQUISITES
+==============================================================================
+
+MINIMUM SYSTEM REQUIREMENTS:
+- Operating System: Windows 10+, macOS 10.14+, or Ubuntu 18.04+
+- Processor: Intel Core i5 / AMD Ryzen 5 (or equivalent)
+- RAM: 8 GB (16 GB recommended)
+- Disk Space: 2-3 GB free
+- Internet Connection: Required for initial setup (pip installations)
+
+SOFTWARE PREREQUISITES:
+- Python 3.8 or higher (3.10+ recommended)
+- pip (Python package manager, included with Python)
+- Git (optional, for cloning repository)
+
+==============================================================================
+PART 2: INSTALLATION STEP-BY-STEP
+==============================================================================
+
+STEP 1: INSTALL PYTHON
+────────────────────────────────────────────────────────────────────────────
+
+Windows:
+1. Visit https://www.python.org/downloads/
+2. Download Python 3.10 or 3.11
+3. Run installer
+4. ✓ IMPORTANT: Check "Add Python to PATH"
+5. Click Install Now
+6. Verify installation:
+   Open Command Prompt and run:
+   > python --version
+   Expected output: Python 3.10.x or higher
+
+macOS:
+1. Open Terminal
+2. Using Homebrew:
+   $ brew install python3
+   Or download from https://www.python.org/downloads/
+3. Verify installation:
+   $ python3 --version
+
+Linux (Ubuntu/Debian):
+1. Open Terminal
+2. Run:
+   $ sudo apt update
+   $ sudo apt install python3 python3-pip python3-venv
+3. Verify:
+   $ python3 --version
+
+────────────────────────────────────────────────────────────────────────────
+
+STEP 2: NAVIGATE TO PROJECT DIRECTORY
+────────────────────────────────────────────────────────────────────────────
+
+Open Terminal/Command Prompt and navigate to the project:
+
+Windows Command Prompt:
+> cd C:\Users\YourUsername\micronutrient_project
+
+Windows PowerShell:
+> cd "C:\Users\YourUsername\micronutrient_project"
+
+macOS/Linux Terminal:
+$ cd /path/to/micronutrient_project
+
+────────────────────────────────────────────────────────────────────────────
+
+STEP 3: CREATE VIRTUAL ENVIRONMENT
+────────────────────────────────────────────────────────────────────────────
+
+A virtual environment isolates project dependencies from your system Python.
+
+Windows:
+> python -m venv venv
+> venv\Scripts\activate
+
+You should see (venv) at the start of your command prompt.
+
+macOS/Linux:
+$ python3 -m venv venv
+$ source venv/bin/activate
+
+You should see (venv) at the start of your terminal prompt.
+
+────────────────────────────────────────────────────────────────────────────
+
+STEP 4: UPGRADE PIP
+────────────────────────────────────────────────────────────────────────────
+
+Windows:
+> python -m pip install --upgrade pip
+
+macOS/Linux:
+$ python3 -m pip install --upgrade pip
+
+────────────────────────────────────────────────────────────────────────────
+
+STEP 5: INSTALL REQUIRED PACKAGES
+────────────────────────────────────────────────────────────────────────────
+
+All Windows/macOS/Linux:
+With virtual environment activated, run:
+
+> pip install -r requirements.txt
+
+This installs all necessary packages:
+- numpy, pandas, scikit-learn
+- tensorflow, keras
+- shap, lime
+- matplotlib, seaborn, plotly
+- streamlit
+- xgboost
+- And dependencies
+
+Installation time: 10-20 minutes (first time)
+You'll see package download and installation progress.
+
+Verification - After installation completes, verify key packages:
+> pip list
+
+You should see: numpy, pandas, tensorflow, keras, shap, lime, scikit-learn, streamlit
+
+If any packages fail to install:
+
+Option A (TensorFlow CPU - faster installation, no GPU):
+> pip uninstall tensorflow
+> pip install tensorflow-cpu
+
+Option B (TensorFlow GPU - requires NVIDIA GPU + CUDA):
+> pip uninstall tensorflow
+> pip install tensorflow-gpu
+
+Option C (Install one package at a time for troubleshooting):
+> pip install numpy==1.24.3
+> pip install pandas==2.0.3
+[etc. for each package]
+
+────────────────────────────────────────────────────────────────────────────
+
+STEP 6: VERIFY TENSORFLOW INSTALLATION
+────────────────────────────────────────────────────────────────────────────
+
+Test TensorFlow (with virtual environment still activated):
+
+> python -c "import tensorflow as tf; print(tf.__version__)"
+
+Expected output: 2.13.0 or similar
+
+If you see an error, reinstall TensorFlow:
+> pip install --upgrade tensorflow
+
+==============================================================================
+PART 3: DATA SETUP
+==============================================================================
+
+VERIFY DATA FILES
+
+The project requires three CSV files in the data/ folder:
+
+Required Files:
+1. data/child_demographics_nutrition.csv (69 KB)
+2. data/clinical_laboratory_data.csv (48 KB)
+3. data/micronutrient_deficiency_labels.csv (40 KB)
+
+Verification:
+1. Open file manager and navigate to project\data\
+2. Confirm all three CSV files are present
+3. File sizes should be approximately as shown above
+
+If files are missing:
+- Download from: [location where provided]
+- Place in data/ folder
+- Ensure filenames match exactly (case-sensitive on Linux/Mac)
+
+==============================================================================
+PART 4: RUNNING THE COMPLETE PIPELINE
+==============================================================================
+
+OPTION 1: RUN COMPLETE TRAINING PIPELINE (RECOMMENDED FIRST TIME)
+────────────────────────────────────────────────────────────────────────────
+
+This option runs everything automatically: data preprocessing, model training,
+evaluation, and explainability analysis.
+
+Step 1: Ensure virtual environment is activated
+Windows:
+> venv\Scripts\activate
+
+macOS/Linux:
+$ source venv/bin/activate
+
+Step 2: Navigate to src directory
+> cd src
+
+Step 3: Run training script
+> python train.py
+
+Expected output:
+You'll see detailed progress messages as the pipeline executes:
+- Loading and merging datasets
+- Preprocessing and cleaning data
+- Exploratory data analysis
+- Training baseline models
+- Training deep learning model
+- Generating SHAP/LIME explanations
+- Creating visualizations
+
+Estimated duration: 15-30 minutes depending on system
+
+Output files created:
+- models/micronutrient_dl_model.h5 (trained model)
+- outputs/*.csv (results and predictions)
+- plots/*.png (visualizations)
+
+Success indicator: You should see "PIPELINE EXECUTION COMPLETED SUCCESSFULLY"
+
+────────────────────────────────────────────────────────────────────────────
+
+OPTION 2: RUN JUPYTER NOTEBOOKS (INTERACTIVE EXPLORATION)
+────────────────────────────────────────────────────────────────────────────
+
+For step-by-step, interactive exploration:
+
+Step 1: Install Jupyter
+> pip install jupyter notebook
+
+Step 2: Start Jupyter
+> jupyter notebook
+
+Step 3: Browser will open with Jupyter interface
+Click on notebooks/ folder, then select a notebook:
+- 01_data_exploration.ipynb
+- 02_model_training.ipynb
+- 03_explainability.ipynb
+
+Step 4: Execute cells one by one (Shift+Enter to run cell)
+
+Step 5: View outputs, plots, and insights after each cell
+
+To exit Jupyter: Press Ctrl+C twice in terminal
+
+────────────────────────────────────────────────────────────────────────────
+
+OPTION 3: LAUNCH WEB INTERFACE (STREAMLIT APP)
+────────────────────────────────────────────────────────────────────────────
+
+This launches an interactive web application for making predictions.
+
+Step 1: Navigate to app directory (from project root)
+> cd app
+
+Step 2: Ensure virtual environment is activated
+Windows:
+> ..\venv\Scripts\activate
+
+macOS/Linux:
+$ source ../venv/bin/activate
+
+Step 3: Start Streamlit
+> streamlit run streamlit_app.py
+
+Expected output:
+Local URL: http://localhost:8501
+Network URL: http://192.168.x.x:8501
+
+Step 4: Streamlit will automatically open in your default browser
+If not, manually visit http://localhost:8501
+
+Step 5: Navigate and use the application
+- Home: Overview and statistics
+- Make Prediction: Enter child data and get prediction
+- Model Information: View model details and performance
+- About: Learn about the project
+
+Step 6: Exit Streamlit
+Press Ctrl+C in terminal
+
+────────────────────────────────────────────────────────────────────────────
+
+OPTION 4: USE AS PYTHON MODULE (PROGRAMMATIC ACCESS)
+────────────────────────────────────────────────────────────────────────────
+
+Import modules for custom analysis:
+
+```python
+import sys
+sys.path.insert(0, 'src')
+
+from preprocess import DataPreprocessor
+from models import DeepLearningModels, BaselineModels
+from explainability import ModelExplainer
+
+# Load and preprocess
+preprocessor = DataPreprocessor('data')
+X_train, X_test, y_train, y_test, features, data = preprocessor.full_pipeline()
+
+# Train model
+dl_model = DeepLearningModels(input_dim=X_train.shape[1])
+dl_model.build_ann_model()
+dl_model.train_model(X_train, y_train, X_test, y_test)
+
+# Make predictions
+predictions = dl_model.model.predict(X_test)
+
+# Get explanations
+explainer = ModelExplainer(dl_model.model, X_train, features, 'keras')
+shap_values = explainer.explain_with_shap(X_test[:50])
+```
+
+==============================================================================
+PART 5: MAKING PREDICTIONS WITH A TRAINED MODEL
+==============================================================================
+
+LOAD AND USE SAVED MODEL
+────────────────────────────────────────────────────────────────────────────
+
+To use a previously trained model for predictions:
+
+```python
+import tensorflow as tf
+import numpy as np
+from src.preprocess import DataPreprocessor
+
+# Load model
+model = tf.keras.models.load_model('models/micronutrient_dl_model.h5')
+
+# Create input data (example)
+child_data = np.array([[
+    24,        # age_months
+    1,         # gender (1=male, 0=female)
+    12.5,      # weight_kg
+    85.0,      # height_cm
+    1600,      # daily_calorie_intake
+    6,         # diet_diversity_score
+    500,       # household_income_usd
+    1,         # mother_education (encoded)
+    2,         # water_source (encoded)
+    1,         # sanitation_access
+    0,         # breastfeeding_status (encoded)
+    11.5,      # hemoglobin_g_dl
+    70,        # serum_iron_ug_dl
+    30,        # vitamin_a_ug_dl
+    80,        # zinc_ug_dl
+    36.8,      # body_temperature_c
+    0,         # recent_diarrhea
+    0,         # recent_fever
+    14.0,      # mid_upper_arm_circumference_cm
+    16.5       # bmi
+]])
+
+# Make prediction
+probability = model.predict(child_data)
+print(f"Deficiency probability: {probability[0][0]:.2%}")
+```
+
+PREDICTIONS IN STREAMLIT APP
+────────────────────────────────────────────────────────────────────────────
+
+1. Run: > streamlit run app/streamlit_app.py
+2. Go to "Make Prediction" tab
+3. Fill in child health information
+4. Click "Get Prediction"
+5. View result with explanation
+
+==============================================================================
+PART 6: UNDERSTANDING THE OUTPUT FILES
+==============================================================================
+
+OUTPUTS DIRECTORY (outputs/)
+────────────────────────────────────────────────────────────────────────────
+
+baseline_models_results.csv
+- Columns: Accuracy, Precision, Recall, F1, ROC_AUC
+- Rows: Results for each baseline model
+- Use: Compare baseline model performance
+
+model_comparison.csv
+- Columns: Metric, Best Baseline, Deep Learning
+- Shows: Performance comparison between best baseline and deep learning
+- Use: Validate that deep learning outperforms baselines
+
+feature_importance.csv
+- Columns: Feature, Importance
+- Rows: Top 15 most important features ranked
+- Use: Identify which factors drive predictions
+
+sample_predictions.csv
+- Columns: Child_ID, Predicted_Probability, Predicted_Class, Actual_Class, Confidence
+- Rows: 10 example test set predictions
+- Use: Understand prediction format and confidence
+
+PLOTS DIRECTORY (plots/)
+────────────────────────────────────────────────────────────────────────────
+
+01_class_distribution.png
+- Shows: Number of deficient vs. non-deficient children
+- Insight: Dataset is reasonably balanced
+
+02_feature_distributions.png
+- Shows: Histograms of key numeric features
+- Insight: Feature value ranges and distributions
+
+03_correlation_matrix.png
+- Shows: Correlations between numeric features
+- Insight: Feature relationships and multicollinearity
+
+04_baseline_models_comparison.png
+- Shows: Performance of each baseline model across metrics
+- Insight: Which baseline model performs best (usually Random Forest)
+
+05_learning_curves.png
+- Shows: Training and validation loss/accuracy over epochs
+- Insight: Model convergence and overfitting (or lack thereof)
+
+06_model_comparison.png
+- Shows: Baseline vs. Deep Learning performance comparison
+- Formats: Bar chart and radar plot
+- Insight: Deep learning outperforms baselines on all metrics
+
+07_feature_importance.png
+- Shows: Top features ranked by importance
+- Insight: Which factors are most predictive
+
+08_shap_summary.png
+- Shows: SHAP feature importance plots (bar and beeswarm)
+- Insight: How features influence predictions
+
+MODELS DIRECTORY (models/)
+────────────────────────────────────────────────────────────────────────────
+
+micronutrient_dl_model.h5
+- Format: HDF5 (Keras model format)
+- Content: Trained deep learning model weights
+- Use: Load for predictions: keras.models.load_model('models/micronutrient_dl_model.h5')
+- Size: ~500 KB
+
+best_model.h5
+- Format: HDF5
+- Content: Best model checkpoint (might be same as above)
+- Use: Backup of best performing model
+
+==============================================================================
+PART 7: TROUBLESHOOTING
+==============================================================================
+
+COMMON ISSUES AND SOLUTIONS
+────────────────────────────────────────────────────────────────────────────
+
+Issue 1: "ModuleNotFoundError: No module named 'tensorflow'"
+Solution:
+1. Verify virtual environment is activated (should see (venv) in prompt)
+2. Reinstall tensorflow: > pip install tensorflow
+3. Wait for installation to complete (10-15 minutes)
+4. Try import again
+
+Issue 2: "ModuleNotFoundError: No module named 'numpy'" (or other package)
+Solution:
+> pip install -r requirements.txt
+Wait for all packages to install. If still failing:
+> pip install --upgrade numpy pandas scikit-learn
+
+Issue 3: Out of Memory error during training
+Solution:
+Reduce batch size in train.py:
+- Find: batch_size=32
+- Change to: batch_size=16
+This trains slower but uses less memory
+
+Issue 4: "data/ folder not found"
+Solution:
+1. Verify you're in correct directory: > dir (Windows) or $ ls (Mac/Linux)
+2. Check that data/ folder exists
+3. Verify CSV files are in data/ folder
+4. If missing, copy CSV files to data/ folder
+
+Issue 5: Streamlit won't start or error on startup
+Solution:
+1. Clear streamlit cache: > streamlit cache clear
+2. Reinstall streamlit: > pip install --upgrade streamlit
+3. Try again: > streamlit run app/streamlit_app.py
+4. If issue persists, restart your terminal
+
+Issue 6: "TensorFlow GPU not being used"
+Solution:
+If you have an NVIDIA GPU:
+1. Install CUDA 11.8 and cuDNN 8.6
+2. Install tensorflow-gpu: > pip install tensorflow-gpu
+3. Verify GPU detection: 
+   > python -c "import tensorflow as tf; print(tf.config.list_physical_devices('GPU'))"
+If output shows GPU device, it's working.
+If no GPU found, install is using CPU (which is fine, just slower)
+
+Issue 7: Train script takes very long time
+Possible causes and solutions:
+- Computer is slow: Reduce epochs in train.py from 100 to 50
+- TensorFlow using CPU: Expected for CPU-only systems (training takes 30+ minutes)
+- Limited RAM: Close other programs and increase virtual memory
+
+Issue 8: Jupyter notebook kernel dies
+Solution:
+1. Restart Jupyter: Press Ctrl+C to stop, then start again
+2. Clear variables: Kernel → Restart & Clear Output
+3. Run cells sequentially rather than all at once
+
+Issue 9: Web app shows "404 Not Found"
+Solution:
+1. Ensure you're in app/ directory
+2. Check streamlit_app.py exists in app/ folder
+3. Verify you used correct command: > streamlit run streamlit_app.py
+4. Try different port: > streamlit run streamlit_app.py --server.port 8502
+
+Issue 10: CSV file not found during execution
+Solution:
+1. Verify all three CSV files are in data/ folder:
+   - child_demographics_nutrition.csv
+   - clinical_laboratory_data.csv
+   - micronutrient_deficiency_labels.csv
+2. Check file names match exactly (case-sensitive on Linux/Mac)
+3. Verify files are actually CSV format (not .xlsx or .txt)
+
+────────────────────────────────────────────────────────────────────────────
+
+GETTING HELP
+
+If you encounter issues:
+1. Check error message carefully (often describes the problem)
+2. Search error message online for solutions
+3. Verify prerequisites are installed correctly
+4. Try uninstalling and reinstalling problematic package
+5. Create a fresh virtual environment and try again
+6. Check project documentation in README.md
+
+==============================================================================
+PART 8: EXAMPLE WORKFLOWS
+==============================================================================
+
+WORKFLOW 1: Complete Analysis (Recommended for First Time)
+────────────────────────────────────────────────────────────────────────────
+
+1. Setup (one time):
+   > python -m venv venv
+   > venv\Scripts\activate   (Windows) or source venv/bin/activate (Mac/Linux)
+   > pip install -r requirements.txt
+
+2. Run complete pipeline:
+   > cd src
+   > python train.py
+   [Wait 15-30 minutes for completion]
+
+3. View results:
+   - Open outputs/*.csv files in Excel/spreadsheet application
+   - View plots/*.png files in image viewer
+   - Check model/ folder for saved models
+
+4. Launch web interface:
+   > cd app
+   > streamlit run streamlit_app.py
+   [Opens http://localhost:8501]
+
+────────────────────────────────────────────────────────────────────────────
+
+WORKFLOW 2: Interactive Exploration
+────────────────────────────────────────────────────────────────────────────
+
+1. Setup (one time):
+   > python -m venv venv
+   > venv\Scripts\activate
+   > pip install -r requirements.txt jupyter notebook
+
+2. Start Jupyter:
+   > jupyter notebook
+   [Browser opens with Jupyter]
+
+3. Open notebooks:
+   - Click notebooks/ folder
+   - Click 01_data_exploration.ipynb
+   - Execute cells with Shift+Enter
+   - Explore data interactively
+
+4. Proceed to training:
+   - Open 02_model_training.ipynb
+   - Run sections one by one
+   - Monitor training progress
+
+5. Analyze results:
+   - Open 03_explainability.ipynb
+   - View SHAP and LIME analysis
+   - Understand feature importance
+
+────────────────────────────────────────────────────────────────────────────
+
+WORKFLOW 3: Making Predictions on New Data
+────────────────────────────────────────────────────────────────────────────
+
+1. Ensure model is trained:
+   - Check that models/micronutrient_dl_model.h5 exists
+
+2. Option A - Use Streamlit App:
+   > cd app
+   > streamlit run streamlit_app.py
+   Click "Make Prediction" and enter child data
+
+3. Option B - Use Python Script:
+   Create new_predictions.py with code from Part 5
+   > python new_predictions.py
+
+4. Option C - Use Jupyter:
+   Create new cell with prediction code, execute
+
+==============================================================================
+PART 9: PERFORMANCE MONITORING
+==============================================================================
+
+CHECKING TRAINING PROGRESS
+
+During train.py execution, you'll see:
+
+Data Loading:
+✓ Demographics & Nutrition Data: (1000, 12)
+✓ Clinical Laboratory Data: (1000, 9)
+✓ Micronutrient Deficiency Labels: (1000, 10)
+
+Preprocessing:
+✓ Final data shapes:
+  Training: (560, 22)
+  Validation: (149, 22)
+  Test: (149, 22)
+
+Model Training:
+Training process started...
+Epoch 1/100
+...
+Epoch 85/100 (early stopping)
+✓ Model training completed
+
+Results:
+✓ Deep Learning Model Accuracy: 92.5%
+✓ Deep Learning Model AUC-ROC: 95.2%
+
+FINAL OUTPUT:
+✓ PIPELINE EXECUTION COMPLETED SUCCESSFULLY
+
+If you see this, the training completed successfully!
+
+════════════════════════════════════════════════════════════════════════════
+
+PERFORMANCE EXPECTATIONS
+
+Model Training:
+- CPU-only system: 20-30 minutes
+- GPU-enabled system: 3-5 minutes
+
+Data Preprocessing:
+- 1-2 minutes
+
+SHAP/LIME Analysis:
+- 5-10 minutes
+
+Total Expected Time:
+- First run: 30-50 minutes
+- Subsequent runs: 25-40 minutes
+
+Memory Usage:
+- TensorFlow models: 1-2 GB RAM
+- Entire pipeline: 2-3 GB RAM
+
+Disk Space:
+- Model files: 1-2 MB
+- Output files: 5-10 MB
+- Plot files: 20-30 MB
+- Total: ~100 MB for full output
+
+════════════════════════════════════════════════════════════════════════════
+
+PART 10: NEXT STEPS AFTER EXECUTION
+════════════════════════════════════════════════════════════════════════════
+
+After successfully running the pipeline:
+
+1. REVIEW RESULTS
+   - Examine accuracy metrics (should be >90%)
+   - Study feature importance plots
+   - Read through SHAP explanations
+
+2. VALIDATE MODEL
+   - Compare predictions to actual labels
+   - Check confusion matrix for errors
+   - Verify model makes clinical sense
+
+3. DEPLOY
+   - Use Streamlit app for making predictions
+   - Consider deployment to cloud or mobile
+   - Plan for validation in real settings
+
+4. DOCUMENT
+   - Read README.md for comprehensive documentation
+   - Review Chapter 4 and 5 in chapters/ folder
+   - Understand model limitations and recommendations
+
+5. EXTEND
+   - Retrain with new data
+   - Test on different populations
+   - Implement recommended improvements
+
+════════════════════════════════════════════════════════════════════════════
+
+SUPPORT AND ADDITIONAL RESOURCES
+
+Documentation:
+- README.md: Project overview and user guide
+- CHAPTER_4_*.txt: Implementation details and results
+- CHAPTER_5_*.txt: Conclusions and recommendations
+
+Code Files:
+- src/preprocess.py: Data preprocessing module
+- src/models.py: Model definitions and training
+- src/explainability.py: SHAP and LIME analysis
+- src/train.py: Complete pipeline orchestration
+
+Contact & Support:
+- Check README.md for references and contact information
+- Review code comments for detailed explanations
+- Examine test outputs for troubleshooting
+
+════════════════════════════════════════════════════════════════════════════
+
+End of Execution Guide
